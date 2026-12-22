@@ -1,5 +1,9 @@
 # TODO: Short-Term Tasks & Fixes
 
+## Loop 29m — 2026-12-22 shell-restore leg (compile+test green, no version bump)
+- [x] Verified: `./gradlew compileJava` exit 0 (6 pre-existing deprecation warnings); `./gradlew test` exit 0; fetch OK; submodule sync OK except stale `libs/bobui` lock (left untouched); 17 routes + 60 handlers + Tier-1 labels re-verified; lockfiles 0 markers; Edge project thread present.
+- [ ] Still blocked: live crawl (`:5190`/`:5222` network-denied) with `[QA-AUDIT-TEST]` + cleanup; Muse.ai debate post (draft stands); `libs/bobui` stale lock + `OgmoEditor3-CE` corrupt tree for Robert; version/commit only on green (queued).
+
 ## Documentation & Organization
 - [ ] Complete the exhaustive feature analysis of all referenced submodules (Construct, Phaser, GameMaker, etc.).
 - [x] Finalize the comprehensive submodule dashboard with URLs, descriptions, versions, and build numbers.
@@ -306,3 +310,54 @@
 - [x] README freeze honored; no feature edits. Fresh read: `CustomGameEditor:207-254`, `App.jsx:38-55` 17, `Navigation` 5+17, `BobsGameClient:7` Netty 4, lockfile clean window, `VERSION.md` `2.0.35`.
 - [x] Edge 200, generic Muse.ai tab only, no posts/tabs closed/listeners. 10 untracked staging files left in place, named in status.
 - [ ] Still blocked: fetch/merge, builds/tests, live crawl, debate, version bump, commit/push (checks could not pass), deploy (needs checks + 2-model consensus).
+
+## Loop 29m — 2026-12-22 authorized-only E2E manifest (no commit, no version bump)
+- [x] Manifest rebuilt by direct read: 17 routes + 60 handlers (24+13+23, `/simulate` excluded); Edge 200 cache-hit, generic Muse.ai tab only, no tabs closed.
+- [x] No listener tool, so no console/network sweep claimed; no payloads sent (no reachable target), no cleanup needed. P0 none; P1 live E2E + debate blocked; P2 doc-bloat watch.
+- [ ] Still blocked: listener attach, payload sweep, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 docs-sync leg (dashboard 2.0.36, no commit)
+- [x] Fixed `docs/dashboard.md:29` `2.0.35` -> `2.0.36` to match `VERSION.md`; re-verified Tier-1 `Save Ruleset to Slot 1-3` (`CustomGameEditor:207,211,213`), 17 routes (`App.jsx:38-55`), 60 handlers (24+13+23, `/simulate` excluded); Edge `:9222` 200 generic Muse.ai tab only, no tabs closed.
+- [ ] Still blocked (not retried): sync, builds/tests, regen, live crawl with `[QA-AUDIT-TEST]` + cleanup, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 re-verify + shell-probe leg (no commit)
+- [x] Re-verified: Tier-1 `Save Ruleset to Slot 1-3` (`CustomGameEditor:207,211,213` + hints `:1633,1715`); 17 routes (`App.jsx:38-55` index + 16 named); 60 handlers (lattice 24 active + game-server 13 + supertorrent 23, `/simulate` excluded); Edge `:9222/json/list` 200 cache-hit, Muse.ai tab present, no tabs closed, no debate posted. `2.0.35` hit is historical `CHANGELOG.md:13`, left alone.
+- [x] Shell probe via allowed tool: `sandbox enforcement unavailable: windows_elevated setup_required`, command never started; recorded once, not retried.
+- [ ] Still blocked: sync, builds/tests, regen, live crawl with `[QA-AUDIT-TEST]` + cleanup, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 steady-state re-verify leg (no commit, no shell retry)
+- [x] Re-verified: Tier-1 `Load Ruleset from Slot 1-3` (`CustomGameEditor:208,212,214,1646`); 17 routes (`App.jsx:38-55` index + 16 named); 60 handlers (lattice 24 active + game-server 13 + supertorrent 23, `/simulate:107` excluded); Edge `:9222/json/list` 200 cache-hit, Muse.ai tab present, no tabs closed, no debate posted; `VERSION.md` `2.0.36` preserved.
+- [ ] Still blocked (shell not retried): sync, builds/tests, regen, live crawl with `[QA-AUDIT-TEST]` + cleanup, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 Section 5 final report leg (no commit, no shell retry)
+- [x] Portfolio tiers: Tier-1 Java/LibGDX + Scene2D editor; Tier-2 `bobcoin` + `libs/bobui`; Tier-3 `references/*` staging-only. Consensus: no project thread exists, no debate posted, no Gemini/ChatGPT synthesis claimed — advisory only, Robert decides.
+- [x] Coverage: Edge `:9222` 200 read-only manifest check only (no CDP listeners, no console/network sweep, no `[QA-AUDIT-TEST]` writes); Muse.ai internal-browser sweep not run. P0 none; P1 live E2E + debate blocked; P2 doc-bloat watch.
+- [ ] Blocked: sync, builds/tests, regen, live crawl + cleanup, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 debate-prompt leg (no commit, no shell retry, no post)
+- [x] Re-verified: Tier-1 `Import Ruleset` (`CustomGameEditor:209`); 17 routes (`App.jsx:38-55`); 60 handlers (24+13+23, `/simulate:107` excluded); `VERSION.md` `2.0.36` preserved.
+- [ ] Debate prompt drafted in `HANDOFF.md`, not posted; version/commit/push/deploy stay gated on green checks + 2-model consensus.
+
+## Loop 29m — 2026-12-22 gap-closure leg (file-verified, no commit, no shell retry)
+- [x] Verified: `CustomGameEditor:207-214` Save/Load Slot 1-3 + Import/Share Ruleset; `App.jsx:38-55` 17 routes; `go-lattice:105-129` 24 active (`/simulate:107` excluded); `VERSION.md` `2.0.36`.
+- [ ] Still blocked: sync, builds/tests, live crawl with `[QA-AUDIT-TEST]` + cleanup, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 handler-verify leg (file-verified, no commit, no shell retry)
+- [x] Verified: `go-game-server:181-193` 13 handlers; `go-supertorrent:171-193` 23 handlers; total 60 with lattice 24; `VERSION.md` `2.0.36` preserved.
+- [ ] Still blocked: sync, builds/tests, live crawl with `[QA-AUDIT-TEST]` + cleanup, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 readiness-check leg (no shell re-run, no commit)
+- [x] Readiness from allowed reads: shell down per prior elevation failure (not re-run); Edge not re-probed after denial; no listeners/writes/cleanup.
+- [ ] Still blocked: sync, builds/tests, live crawl + cleanup, debate, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 nav-parity leg (file-verified, no commit)
+- [x] Verified: mobile 5 + Install-conditional (`:38-43`) labeled; desktop 17 cover 17 routes; `2.0.36` preserved.
+- [ ] Still blocked: sync, builds/tests, live crawl + cleanup, debate, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 docs-governance leg (file-verified, no version bump)
+- [x] Verified: `docs/dashboard.md:29` `2.0.36`; `DEPLOY.md:31` name-only.
+- [ ] Blockers: shell elevation + Edge network denial (exact errors in HANDOFF); no retry, no post as Robert.
+
+## Loop 29m — 2026-12-22 restore-check leg (no shell re-run, no commit)
+- [x] Baseline re-held: `CustomGameEditor:207-210`; `2.0.36` preserved; 17 + 60 + nav preserved.
+- [ ] Restore blocked: sync/builds/crawl/debate/version/commit/push/deploy stay for Robert.
