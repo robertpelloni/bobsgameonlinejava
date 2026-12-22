@@ -172,86 +172,86 @@ public class CustomGameEditor extends Scene2DPanel {
         presetSlotsTable = new Table();
         templateCatalogTable = new Table();
         unifiedLibraryTable = new Table();
-        blockUseNormalCheckbox = new CheckBox(" Use in normal pieces", skin);
-        blockUseGarbageCheckbox = new CheckBox(" Use as garbage", skin);
-        blockUseFillerCheckbox = new CheckBox(" Use as filler", skin);
-        blockFlashingCheckbox = new CheckBox(" Flashing special", skin);
-        blockMatchAnyColorCheckbox = new CheckBox(" Match any color", skin);
-        blockCounterCheckbox = new CheckBox(" Counter type", skin);
-        blockClearEveryOtherLineCheckbox = new CheckBox(" Clear every other line", skin);
-        blockIgnoreChainConnectionsCheckbox = new CheckBox(" Ignore chain connections", skin);
-        blockIgnoreMovingDownCheckbox = new CheckBox(" Ignore moving down", skin);
-        blockRequireChainPresenceCheckbox = new CheckBox(" Required in chain", skin);
-        blockAddToExplodingChainCheckbox = new CheckBox(" Add to exploding chain", skin);
-        blockRemoveColorFieldCheckbox = new CheckBox(" Remove same-color field blocks", skin);
-        blockDiamondColorFieldCheckbox = new CheckBox(" Diamond-color field swap", skin);
-        cascadeGravityCheckbox = new CheckBox(" Cascade gravity", skin);
-        disconnectedGravityCheckbox = new CheckBox(" Disconnected-only gravity", skin);
-        chainRowCheckbox = new CheckBox(" Chain rows", skin);
-        chainColumnCheckbox = new CheckBox(" Chain columns", skin);
-        chainDiagonalCheckbox = new CheckBox(" Chain diagonals", skin);
-        recursiveChainCheckbox = new CheckBox(" Recursive chain search", skin);
-        nextPieceEnabledCheckbox = new CheckBox(" Show next pieces", skin);
-        holdPieceEnabledCheckbox = new CheckBox(" Enable hold piece", skin);
-        bagRandomizerCheckbox = new CheckBox(" Use bag randomizer", skin);
-        hardDropPunchCheckbox = new CheckBox(" Hard-drop punch-through", skin);
-        twoSpaceWallKickCheckbox = new CheckBox(" Two-space wall kick", skin);
-        diagonalWallKickCheckbox = new CheckBox(" Diagonal wall kick", skin);
-        pieceClimbingCheckbox = new CheckBox(" Piece climbing", skin);
-        flip180Checkbox = new CheckBox(" Allow 180 flip", skin);
-        floorKickCheckbox = new CheckBox(" Allow floor kick", skin);
+        blockUseNormalCheckbox = new CheckBox("Use in normal pieces", skin);
+        blockUseGarbageCheckbox = new CheckBox("Use as garbage", skin);
+        blockUseFillerCheckbox = new CheckBox("Use as filler", skin);
+        blockFlashingCheckbox = new CheckBox("Flashing special", skin);
+        blockMatchAnyColorCheckbox = new CheckBox("Match any color", skin);
+        blockCounterCheckbox = new CheckBox("Counter type", skin);
+        blockClearEveryOtherLineCheckbox = new CheckBox("Clear every other line", skin);
+        blockIgnoreChainConnectionsCheckbox = new CheckBox("Ignore chain connections", skin);
+        blockIgnoreMovingDownCheckbox = new CheckBox("Ignore moving down", skin);
+        blockRequireChainPresenceCheckbox = new CheckBox("Required in chain", skin);
+        blockAddToExplodingChainCheckbox = new CheckBox("Add to exploding chain", skin);
+        blockRemoveColorFieldCheckbox = new CheckBox("Remove same-color field blocks", skin);
+        blockDiamondColorFieldCheckbox = new CheckBox("Diamond-color field swap", skin);
+        cascadeGravityCheckbox = new CheckBox("Cascade gravity", skin);
+        disconnectedGravityCheckbox = new CheckBox("Disconnected-only gravity", skin);
+        chainRowCheckbox = new CheckBox("Chain rows", skin);
+        chainColumnCheckbox = new CheckBox("Chain columns", skin);
+        chainDiagonalCheckbox = new CheckBox("Chain diagonals", skin);
+        recursiveChainCheckbox = new CheckBox("Recursive chain search", skin);
+        nextPieceEnabledCheckbox = new CheckBox("Show next pieces", skin);
+        holdPieceEnabledCheckbox = new CheckBox("Enable hold piece", skin);
+        bagRandomizerCheckbox = new CheckBox("Use bag randomizer", skin);
+        hardDropPunchCheckbox = new CheckBox("Hard-drop punch-through", skin);
+        twoSpaceWallKickCheckbox = new CheckBox("Two-space wall kick", skin);
+        diagonalWallKickCheckbox = new CheckBox("Diagonal wall kick", skin);
+        pieceClimbingCheckbox = new CheckBox("Piece climbing", skin);
+        flip180Checkbox = new CheckBox("Allow 180 flip", skin);
+        floorKickCheckbox = new CheckBox("Allow floor kick", skin);
         hintLabel.setWrap(true);
         blockDetailsLabel.setWrap(true);
         summaryLabel.setWrap(true);
 
-        saveSlot1Btn = new TextButton("Save Slot 1", skin);
-        loadSlot1Btn = new TextButton("Load Slot 1", skin);
-        importBtn = new TextButton("Import", skin);
-        shareBtn = new TextButton("Share", skin);
-        saveSlot2Btn = new TextButton("Save Slot 2", skin);
-        loadSlot2Btn = new TextButton("Load Slot 2", skin);
-        saveSlot3Btn = new TextButton("Save Slot 3", skin);
-        loadSlot3Btn = new TextButton("Load Slot 3", skin);
-        presetClassicBtn = new TextButton("Classic Drop", skin);
-        presetSprintBtn = new TextButton("Sprint Drop", skin);
-        presetCascadeBtn = new TextButton("Cascade Puzzle", skin);
-        presetZenBtn = new TextButton("Zen Garden", skin);
-        presetStackBtn = new TextButton("Stack Arcade", skin);
-        presetMicroBtn = new TextButton("Micro Stack", skin);
-        addBlockBtn = new TextButton("Add Block", skin);
-        removeBlockBtn = new TextButton("Remove Block", skin);
-        prevBlockBtn = new TextButton("< Block", skin);
-        nextBlockBtn = new TextButton("Block >", skin);
-        renameBlockBtn = new TextButton("Rename Block", skin);
-        recolorBlockBtn = new TextButton("Set Block Color", skin);
-        addBlockColorBtn = new TextButton("Add Palette Color", skin);
-        removeBlockColorBtn = new TextButton("Remove Palette Color", skin);
-        recolorSpecialBlockBtn = new TextButton("Set Special Color", skin);
-        blockSpecialChanceBtn = new TextButton("Special Chance", skin);
-        blockSpecialFrequencyBtn = new TextButton("Special Frequency", skin);
-        assignBlockToPieceBtn = new TextButton("Assign Block To Piece", skin);
-        clearPieceBlockBtn = new TextButton("Clear Piece Block", skin);
-        assignBlockRewardBtn = new TextButton("Use Selected Piece as Reward", skin);
-        clearBlockRewardBtn = new TextButton("Clear Reward", skin);
-        addBlockConversionBtn = new TextButton("Add Conversion Pair", skin);
-        clearBlockConversionsBtn = new TextButton("Clear Conversions", skin);
-        addPieceBtn = new TextButton("Add Piece Type", skin);
-        duplicatePieceBtn = new TextButton("Duplicate Piece", skin);
-        removePieceBtn = new TextButton("Remove Piece", skin);
-        addRotationBtn = new TextButton("Add Rotation", skin);
-        duplicateRotationBtn = new TextButton("Duplicate Rotation", skin);
-        normalizeRotationBtn = new TextButton("Normalize Rotation", skin);
-        centerRotationBtn = new TextButton("Center Rotation", skin);
-        centerAllRotationsBtn = new TextButton("Center All", skin);
-        normalizeAllRotationsBtn = new TextButton("Normalize All", skin);
-        removeDuplicateRotationsBtn = new TextButton("Clear Duplicates", skin);
-        removeEmptyRotationsBtn = new TextButton("Clear Empty", skin);
-        removeRotationBtn = new TextButton("Remove Rotation", skin);
-        prevPieceBtn = new TextButton("< Piece", skin);
-        nextPieceBtn = new TextButton("Piece >", skin);
-        prevRotationBtn = new TextButton("< Rot", skin);
-        nextRotationBtn = new TextButton("Rot >", skin);
-        clearRotationBtn = new TextButton("Clear Rotation", skin);
+        saveSlot1Btn = new TextButton("Save Ruleset to Slot 1", skin);
+        loadSlot1Btn = new TextButton("Load Ruleset from Slot 1", skin);
+        importBtn = new TextButton("Import Ruleset", skin);
+        shareBtn = new TextButton("Share Ruleset", skin);
+        saveSlot2Btn = new TextButton("Save Ruleset to Slot 2", skin);
+        loadSlot2Btn = new TextButton("Load Ruleset from Slot 2", skin);
+        saveSlot3Btn = new TextButton("Save Ruleset to Slot 3", skin);
+        loadSlot3Btn = new TextButton("Load Ruleset from Slot 3", skin);
+        presetClassicBtn = new TextButton("Apply Classic Drop", skin);
+        presetSprintBtn = new TextButton("Apply Sprint Drop", skin);
+        presetCascadeBtn = new TextButton("Apply Cascade Puzzle", skin);
+        presetZenBtn = new TextButton("Apply Zen Garden", skin);
+        presetStackBtn = new TextButton("Apply Stack Arcade", skin);
+        presetMicroBtn = new TextButton("Apply Micro Stack", skin);
+        addBlockBtn = new TextButton("Add New Block Type", skin);
+        removeBlockBtn = new TextButton("Remove Selected Block", skin);
+        prevBlockBtn = new TextButton("Previous Selected Block", skin);
+        nextBlockBtn = new TextButton("Next Selected Block", skin);
+        renameBlockBtn = new TextButton("Rename Selected Block", skin);
+        recolorBlockBtn = new TextButton("Set Selected Block Color", skin);
+        addBlockColorBtn = new TextButton("Add Selected Block Palette Color", skin);
+        removeBlockColorBtn = new TextButton("Remove Selected Block Palette Color", skin);
+        recolorSpecialBlockBtn = new TextButton("Set Selected Block Special Color", skin);
+        blockSpecialChanceBtn = new TextButton("Set Selected Block Special Chance", skin);
+        blockSpecialFrequencyBtn = new TextButton("Set Selected Block Special Frequency", skin);
+        assignBlockToPieceBtn = new TextButton("Assign Selected Block to Selected Piece", skin);
+        clearPieceBlockBtn = new TextButton("Clear Selected Piece Block Override", skin);
+        assignBlockRewardBtn = new TextButton("Use Selected Piece as Reward for Selected Block", skin);
+        clearBlockRewardBtn = new TextButton("Clear Selected Block Reward Piece", skin);
+        addBlockConversionBtn = new TextButton("Add Selected Block Conversion Pair", skin);
+        clearBlockConversionsBtn = new TextButton("Clear Selected Block Conversion Pairs", skin);
+        addPieceBtn = new TextButton("Add New Piece Type", skin);
+        duplicatePieceBtn = new TextButton("Duplicate Selected Piece", skin);
+        removePieceBtn = new TextButton("Remove Selected Piece", skin);
+        addRotationBtn = new TextButton("Add New Piece Rotation", skin);
+        duplicateRotationBtn = new TextButton("Duplicate Selected Rotation in Selected Piece", skin);
+        normalizeRotationBtn = new TextButton("Normalize Selected Rotation in Selected Piece", skin);
+        centerRotationBtn = new TextButton("Center Selected Rotation in Selected Piece", skin);
+        centerAllRotationsBtn = new TextButton("Center All Rotations in Selected Piece", skin);
+        normalizeAllRotationsBtn = new TextButton("Normalize All Rotations in Selected Piece", skin);
+        removeDuplicateRotationsBtn = new TextButton("Clear Duplicate Rotations in Selected Piece", skin);
+        removeEmptyRotationsBtn = new TextButton("Clear Empty Rotations in Selected Piece", skin);
+        removeRotationBtn = new TextButton("Remove Selected Rotation in Selected Piece", skin);
+        prevPieceBtn = new TextButton("Previous Selected Piece", skin);
+        nextPieceBtn = new TextButton("Next Selected Piece", skin);
+        prevRotationBtn = new TextButton("Previous Selected Rotation", skin);
+        nextRotationBtn = new TextButton("Next Selected Rotation", skin);
+        clearRotationBtn = new TextButton("Clear Selected Rotation Cells", skin);
 
         Table presetRow = new Table();
         presetRow.defaults().pad(4);
@@ -1427,7 +1427,14 @@ public class CustomGameEditor extends Scene2DPanel {
 
     private void shareGame() {
         applyRuleCheckboxes();
-        String payload = currentGameType.toBase64GZippedGSON();
+        String payload;
+        try {
+            payload = currentGameType.toBase64GZippedGSON();
+        } catch (Exception e) {
+            e.printStackTrace();
+            summaryLabel.setText("Failed to build share link for current ruleset.");
+            return;
+        }
         String url = "https://bobsgame.com/#play=" + payload;
         pushRecentHistoryEntry("share", payload, currentGameType);
         pushRecentAction("Generated a share link for " + (currentGameType.name == null || currentGameType.name.isEmpty() ? "current ruleset" : currentGameType.name) + ".");
@@ -1565,17 +1572,18 @@ public class CustomGameEditor extends Scene2DPanel {
         );
     }
 
-    private void rebuildUnifiedLibraryTable() {
-        unifiedLibraryTable.clearChildren();
-        unifiedLibraryTable.defaults().left().pad(3);
-
+    private void renderPresetCatalogEntries(Table target, boolean builtInPrefix) {
         for (PresetCatalogEntry entry : getPresetCatalogEntries()) {
-            Label meta = new Label("Built-In Template — " + entry.family + "\n" + entry.title + "\n" + entry.description + "\n" + entry.mode + " • Grid " + entry.grid + " • Gravity/Lock " + entry.gravityLock + "\n" + entry.preview + " • " + entry.chain, engine.uiSkin);
+            String heading = builtInPrefix ? "Built-In Template — " + entry.family : entry.family + " — " + entry.title;
+            String body = builtInPrefix
+                ? entry.title + "\n" + entry.description + "\n" + entry.mode + " • Grid " + entry.grid + " • Gravity/Lock " + entry.gravityLock + "\n" + entry.preview + " • " + entry.chain
+                : entry.description + "\n" + entry.mode + " • Grid " + entry.grid + " • Gravity/Lock " + entry.gravityLock + "\n" + entry.preview + " • " + entry.chain;
+            Label meta = new Label(heading + "\n" + body, engine.uiSkin);
             meta.setWrap(true);
-            TextButton applyBtn = new TextButton("Apply", engine.uiSkin);
-            TextButton save1Btn = new TextButton("Save 1", engine.uiSkin);
-            TextButton save2Btn = new TextButton("Save 2", engine.uiSkin);
-            TextButton save3Btn = new TextButton("Save 3", engine.uiSkin);
+            TextButton applyBtn = new TextButton("Apply " + entry.title, engine.uiSkin);
+            TextButton save1Btn = new TextButton("Save Template to Slot 1", engine.uiSkin);
+            TextButton save2Btn = new TextButton("Save Template to Slot 2", engine.uiSkin);
+            TextButton save3Btn = new TextButton("Save Template to Slot 3", engine.uiSkin);
             final String presetKey = entry.key;
             applyBtn.addListener(new ClickListener() {
                 @Override
@@ -1607,15 +1615,22 @@ public class CustomGameEditor extends Scene2DPanel {
             actions.add(save1Btn);
             actions.add(save2Btn);
             actions.add(save3Btn);
-            unifiedLibraryTable.add(meta).width(360).left();
-            unifiedLibraryTable.add(actions).left().row();
+            target.add(meta).width(360).left();
+            target.add(actions).left().row();
         }
+    }
+
+    private void rebuildUnifiedLibraryTable() {
+        unifiedLibraryTable.clearChildren();
+        unifiedLibraryTable.defaults().left().pad(3);
+
+        renderPresetCatalogEntries(unifiedLibraryTable, true);
 
         for (int i = 0; i < presetSlots.length; i++) {
             final int slotIndex = i;
             GameType preset = presetSlots[i];
             String label = preset == null
-                ? "Saved Slot — Slot " + (i + 1) + "\nEmpty"
+                ? "Saved Slot — Slot " + (i + 1) + "\nEmpty — use Save Ruleset to Slot " + (i + 1) + " or Save Template to Slot " + (i + 1) + " to fill"
                 : "Saved Slot — Slot " + (i + 1) + "\n" + (preset.name == null || preset.name.isEmpty() ? "Unnamed Ruleset" : preset.name)
                     + "\n" + preset.gameMode
                     + " • " + preset.pieceTypes.size() + " pieces"
@@ -1628,8 +1643,8 @@ public class CustomGameEditor extends Scene2DPanel {
             } else {
                 Table actions = new Table();
                 actions.defaults().pad(2);
-                TextButton loadBtn = new TextButton("Load", engine.uiSkin);
-                TextButton deleteBtn = new TextButton("Delete", engine.uiSkin);
+                TextButton loadBtn = new TextButton("Load Ruleset from Slot " + (slotIndex + 1), engine.uiSkin);
+                TextButton deleteBtn = new TextButton("Delete Ruleset in Slot " + (slotIndex + 1), engine.uiSkin);
                 loadBtn.addListener(new ClickListener() {
                     @Override
                     public void clicked(InputEvent event, float x, float y) {
@@ -1654,9 +1669,9 @@ public class CustomGameEditor extends Scene2DPanel {
             String when = new java.text.SimpleDateFormat("HH:mm").format(new java.util.Date(entry.timestamp));
             Label meta = new Label("Recent " + entry.source + "\n" + entry.gameName + "\n" + entry.pieceCount + " pieces • " + entry.rotationCount + " rotations • " + when, engine.uiSkin);
             meta.setWrap(true);
-            TextButton loadBtn = new TextButton("Load", engine.uiSkin);
-            TextButton copyBtn = new TextButton("Copy Link", engine.uiSkin);
-            TextButton deleteBtn = new TextButton("Delete", engine.uiSkin);
+            TextButton loadBtn = new TextButton("Load History Ruleset", engine.uiSkin);
+            TextButton copyBtn = new TextButton("Copy History Share Link", engine.uiSkin);
+            TextButton deleteBtn = new TextButton("Delete History Entry", engine.uiSkin);
             loadBtn.addListener(new ClickListener() {
                 @Override
                 public void clicked(InputEvent event, float x, float y) {
@@ -1688,47 +1703,7 @@ public class CustomGameEditor extends Scene2DPanel {
     private void rebuildTemplateCatalogTable() {
         templateCatalogTable.clearChildren();
         templateCatalogTable.defaults().left().pad(3);
-        for (PresetCatalogEntry entry : getPresetCatalogEntries()) {
-            Label meta = new Label(entry.family + " — " + entry.title + "\n" + entry.description + "\n" + entry.mode + " • Grid " + entry.grid + " • Gravity/Lock " + entry.gravityLock + "\n" + entry.preview + " • " + entry.chain, engine.uiSkin);
-            meta.setWrap(true);
-            TextButton applyBtn = new TextButton("Apply", engine.uiSkin);
-            TextButton save1Btn = new TextButton("Save 1", engine.uiSkin);
-            TextButton save2Btn = new TextButton("Save 2", engine.uiSkin);
-            TextButton save3Btn = new TextButton("Save 3", engine.uiSkin);
-            final String presetKey = entry.key;
-            applyBtn.addListener(new ClickListener() {
-                @Override
-                public void clicked(InputEvent event, float x, float y) {
-                    applyPreset(presetKey);
-                }
-            });
-            save1Btn.addListener(new ClickListener() {
-                @Override
-                public void clicked(InputEvent event, float x, float y) {
-                    savePresetTemplateToSlot(presetKey, 0);
-                }
-            });
-            save2Btn.addListener(new ClickListener() {
-                @Override
-                public void clicked(InputEvent event, float x, float y) {
-                    savePresetTemplateToSlot(presetKey, 1);
-                }
-            });
-            save3Btn.addListener(new ClickListener() {
-                @Override
-                public void clicked(InputEvent event, float x, float y) {
-                    savePresetTemplateToSlot(presetKey, 2);
-                }
-            });
-            Table actions = new Table();
-            actions.defaults().pad(2);
-            actions.add(applyBtn);
-            actions.add(save1Btn);
-            actions.add(save2Btn);
-            actions.add(save3Btn);
-            templateCatalogTable.add(meta).width(360).left();
-            templateCatalogTable.add(actions).left().row();
-        }
+        renderPresetCatalogEntries(templateCatalogTable, false);
     }
 
     private void rebuildPresetSlotTable() {
@@ -1737,7 +1712,7 @@ public class CustomGameEditor extends Scene2DPanel {
         for (int i = 0; i < presetSlots.length; i++) {
             GameType preset = presetSlots[i];
             String label = preset == null
-                ? "Slot " + (i + 1) + ": Empty"
+                ? "Slot " + (i + 1) + ": Empty — use Save Ruleset to Slot " + (i + 1) + " to store the current ruleset"
                 : "Slot " + (i + 1) + ": " + (preset.name == null || preset.name.isEmpty() ? "Unnamed Ruleset" : preset.name)
                     + " • " + preset.gameMode
                     + " • " + preset.pieceTypes.size() + " pieces"
@@ -1811,8 +1786,8 @@ public class CustomGameEditor extends Scene2DPanel {
             String when = new java.text.SimpleDateFormat("HH:mm").format(new java.util.Date(entry.timestamp));
             String title = entry.gameName + " • " + entry.source + " • " + entry.pieceCount + " pieces • " + entry.rotationCount + " rotations • " + when;
             Label label = new Label(title, engine.uiSkin);
-            TextButton loadBtn = new TextButton("Load", engine.uiSkin);
-            TextButton copyBtn = new TextButton("Copy Link", engine.uiSkin);
+            TextButton loadBtn = new TextButton("Load History Ruleset", engine.uiSkin);
+            TextButton copyBtn = new TextButton("Copy History Share Link", engine.uiSkin);
             loadBtn.addListener(new ClickListener() {
                 @Override
                 public void clicked(InputEvent event, float x, float y) {
@@ -2159,7 +2134,7 @@ public class CustomGameEditor extends Scene2DPanel {
     private void rebuildRotationOverview(PieceType pieceType) {
         rotationOverviewTable.clearChildren();
         if (pieceType == null || pieceType.rotationSet == null || pieceType.rotationSet.size() == 0) {
-            rotationOverviewTable.add(new Label("No rotations yet.", engine.uiSkin)).left();
+            rotationOverviewTable.add(new Label("No rotations in Selected Piece yet — use Add New Piece Rotation first.", engine.uiSkin)).left();
             return;
         }
 
@@ -2168,9 +2143,10 @@ public class CustomGameEditor extends Scene2DPanel {
         for (int i = 0; i < pieceType.rotationSet.size(); i++) {
             final int rotationIndex = i;
             final Piece.Rotation rotation = pieceType.rotationSet.get(i);
-            String prefix = (rotationIndex == selectedRotationIndex) ? "> " : "";
-            String duplicateLabel = duplicateIndices.contains(rotationIndex) ? ", dup" : "";
-            TextButton button = new TextButton(prefix + "R" + rotationIndex + " (" + getFilledCellCount(rotation) + ", " + getRotationBoundingBox(rotation) + duplicateLabel + ")", engine.uiSkin);
+            boolean isSelected = (rotationIndex == selectedRotationIndex);
+            String actionLabel = isSelected ? "Selected Rotation in Selected Piece " : "Select Rotation in Selected Piece ";
+            String duplicateLabel = duplicateIndices.contains(rotationIndex) ? ", duplicate" : "";
+            TextButton button = new TextButton(actionLabel + rotationIndex + ": " + getFilledCellCount(rotation) + " cells, " + getRotationBoundingBox(rotation) + duplicateLabel, engine.uiSkin);
             button.addListener(new ClickListener() {
                 @Override
                 public void clicked(InputEvent event, float x, float y) {
@@ -2355,6 +2331,10 @@ public class CustomGameEditor extends Scene2DPanel {
         flip180Checkbox.setChecked(currentGameType.flip180Allowed);
         floorKickCheckbox.setChecked(currentGameType.floorKickAllowed);
 
+        loadSlot1Btn.setDisabled(presetSlots[0] == null);
+        loadSlot2Btn.setDisabled(presetSlots[1] == null);
+        loadSlot3Btn.setDisabled(presetSlots[2] == null);
+
         String selectedPieceBlockOverride = "default/random pool";
         if (pieceType != null && pieceType.overrideBlockTypes_UUID != null && !pieceType.overrideBlockTypes_UUID.isEmpty()) {
             BlockType overrideBlock = currentGameType.getBlockTypeByUUID(pieceType.overrideBlockTypes_UUID.get(0));
@@ -2435,6 +2415,14 @@ public class CustomGameEditor extends Scene2DPanel {
                 gridButtons[y][x].setText(filled ? "■" : "·");
                 gridButtons[y][x].setDisabled(pieceType == null);
             }
+        }
+
+        if (pieceType == null) {
+            hintLabel.setText("Add a piece type first to enable the 4x4 grid, then click cells to build its shape.");
+        } else if (rotation == null) {
+            hintLabel.setText("Add a rotation first, then click 4x4 grid cells to add or remove blocks.");
+        } else {
+            hintLabel.setText("Build piece shapes with the 4x4 grid. Add pieces and rotations to sketch rules live.");
         }
 
         int currentRotationCount = pieceType != null && pieceType.rotationSet != null ? pieceType.rotationSet.size() : 0;

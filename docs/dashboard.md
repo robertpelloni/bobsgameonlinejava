@@ -26,6 +26,6 @@ The project uses the following submodules located in `libs/`:
 | `libs/commons-lang` | https://github.com/apache/commons-lang | Apache Commons Lang |
 
 ## Build Status
-- **Current Version:** 0.1.7
+- **Current Version:** 2.0.35
 - **Build System:** Gradle
 - **Command:** `./gradlew clean build`

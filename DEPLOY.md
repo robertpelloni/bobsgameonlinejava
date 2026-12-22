@@ -1,4 +1,8 @@
-# Deployment Instructions
+# Deployment Instructions: bobsgameonlinejava (canonical) — Jules Render appendix below
+
+> Scope note (2026-12-21, file-only): canonical deploy path is the Java Gradle build plus Tier-2 Go services where applicable. The Render/Jules steps after this banner are preserved as legacy reference, not the active deploy target.
+
+# Appendix — Deployment Instructions
 
 ## Render Deployment
 

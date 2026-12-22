@@ -2,6 +2,186 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.35] - 2026-12-22 loop 29m green leg (verified, unpushed)
+- Verified: `./gradlew compileJava` exit 0; `./gradlew test` exit 0; 0 markers in both lockfiles; 17 routes (`App.jsx:38-55`); 60 handlers (lattice 24 + game-server 13 + supertorrent 23, `/simulate` excluded); Tier-1 Selected-explicit labels hold with 0 bare-shorthand hits.
+- Probes: Edge `:9222/json/list` 31 tabs incl Muse.ai `(1) Chat — Bobbi` (`C77D49B4`), no tabs closed, no debate posted (no project thread); `127.0.0.1:3200/dashboard` 200; `:5222/`, `:5190/`, `:4001/status` refused (000) — live crawl blocked, no writes sent.
+- Origin `main` +7 docs-only (builder prompt + `.pi-lens` ignore) merged; local `.gitignore` superset kept.
+
+## [Unreleased] - 2026-12-22 /loop docs-sync leg (file-only, no commit, no version bump)
+- Verified deltas: `VERSION.md` `2.0.34`; 17 frontend routes; 60 handlers (24+13+23, `/simulate` excluded); Tier-1 explicit labels hold; zero markers; Edge `:9222` 200.
+- Still blocked: live QA with `[QA-AUDIT-TEST]` cleanup, Muse.ai debate, version bump, commit/push.
+
+## [Unreleased] - 2026-12-22 /loop Lockfile regen leg (regen green, uncommitted)
+- Regenerated `bobcoin/game-server/package-lock.json` via `npm install --no-audit --no-fund` exit 0; merge tail gone, never hand-edited.
+- Verified: compile exit 0 (6 warnings); test exit 0; 0 marker hits; 17 routes; 60 handlers.
+- Still blocked: live crawl (approval), debate (no thread), version bump, commit/push.
+
+## [Unreleased] - 2026-12-22 /loop Single-rotation scope leg (file-only, uncommitted, unverified by build)
+- Changed text-only, no logic: `CustomGameEditor:242-244,249` single rotation actions now `in Selected Piece` (scope `getSelectedRotation:2126-2128`).
+- Re-verified by direct read: Tier-1 `238-254`; 17 routes; 60 handlers (24+13+23).
+- Still blocked: compile, regen, crawl, debate, version bump, commit/push (shell down).
+
+## [Unreleased] - 2026-12-22 /loop Empty-rotation hint scope leg (file-only, uncommitted, unverified by build)
+- Changed text-only, no logic: `CustomGameEditor:2137` empty hint now `No rotations in Selected Piece yet` (scope `getSelectedPiece:2301`).
+- Re-verified by direct read: Tier-1 `2134-2149`; 17 routes; 60 handlers (24+13+23).
+- Still blocked: compile, regen, crawl, debate, version bump, commit/push (shell down).
+
+## [Unreleased] - 2026-12-22 /loop Rotation-overview scope leg (file-only, uncommitted, unverified by build)
+- Changed text-only, no logic: `CustomGameEditor:2147` overview now `Selected/Select Rotation in Selected Piece` (scope `getSelectedPiece:2301`).
+- Re-verified by direct read: Tier-1 `207-254`; 17 routes; 60 handlers (24+13+23).
+- Still blocked: compile, regen, crawl, debate, version bump, commit/push (shell down).
+
+## [Unreleased] - 2026-12-22 /loop Empty-slot hint leg (file-only, uncommitted, unverified by build)
+- Changed text-only, no logic: `CustomGameEditor:1632-1633` empty-slot hint now `use Save Ruleset to Slot N or Save Template to Slot N to fill`.
+- Re-verified: hint + Tier-1 labels hold; routes 17; handlers 60 (24+13+23).
+- Still blocked: compile, regen, crawl, debate, version bump, commit/push (shell down).
+
+## [Unreleased] - 2026-12-22 /loop Copy-history scope leg (file-only, uncommitted, unverified by build)
+- Changed text-only, no logic: `CustomGameEditor:1673,1790` `Copy Share Link` -> `Copy History Share Link` (both `copyRecentHistoryEntry:1684,1800`).
+- Re-verified: 2 labels by search; routes 17 + handlers 60 by direct read; Edge 200, no Muse.ai tab visible.
+- Still blocked: compile, regen, crawl, debate, version bump, commit/push (shell down).
+
+## [Unreleased] - 2026-12-22 /loop Clear-reward scope leg (file-only, uncommitted, unverified by build)
+- Changed text-only, no logic: `CustomGameEditor:235` `Clear Selected Reward Piece` -> `Clear Selected Block Reward Piece` (scope `clearSelectedBlockReward:1086` on `getSelectedBlock:1087`).
+- Re-verified: `:235`; routes 17 direct-read; lattice 24 direct-read + 13/23 preserved = 60; Edge 200, no Muse.ai tab visible.
+- Still blocked: compile, regen, crawl, debate, version bump, commit/push (shell down).
+
+## [Unreleased] - 2026-12-22 /loop Reward-scope leg (file-only, uncommitted, unverified by build)
+- Changed text-only, no logic: `CustomGameEditor:234` `Use Selected Piece as Reward` -> `Use Selected Piece as Reward for Selected Block` (scope `getSelectedBlock:1077` + `getSelectedPiece:1078`).
+- Re-verified at `:234`; manifests preserved (`2.0.34`, 17 routes, 60 handlers).
+- Still blocked: compile, regen, crawl, debate, version bump, commit/push (shell down).
+
+## [Unreleased] - 2026-12-22 /loop Assign-scope leg (file-only, uncommitted, unverified by build)
+- Changed text-only, no logic: `CustomGameEditor:232` `Assign Selected Block to Piece` -> `Assign Selected Block to Selected Piece` (scope `getSelectedBlock:1059` + `getSelectedPiece:1060`).
+- Re-verified: label at `:232`; routes 17 by direct read; handlers preserved 60; `VERSION.md` `2.0.34`.
+- Still blocked: compile, regen, crawl, debate, version bump, commit/push (shell down).
+
+## [Unreleased] - 2026-12-22 /loop manifest re-verify + shell-holder path (file-only, no commit, no version bump)
+- Re-verified: `VERSION.md` `2.0.34`; 17 routes; 60 handlers (24+13+23, `/simulate` excluded); Tier-1 labels hold (`:221,:233,:245-248,:1672,:1789`).
+- Clock by turns (shell down for `date`); ordered path blocked: submodule sync, game-server regen, Gradle compile/test + smoke, live crawl with `[QA-AUDIT-TEST]` cleanup, debate, version/commit only on green.
+
+## [Unreleased] - 2026-12-22 /loop History-load scope leg (file-only, uncommitted, unverified by build)
+- Changed text-only, no logic: `CustomGameEditor:1672,1789` `Load Ruleset` -> `Load History Ruleset` (both `loadRecentHistoryEntry`; disambiguates from slot loads).
+- Re-verified by search: 2 hits, 0 bare `Load Ruleset` left; `VERSION.md` `2.0.34`.
+- Still blocked: compile, regen, crawl, debate, version bump, commit/push (shell down).
+
+## [Unreleased] - 2026-12-22 /loop Piece-override scope leg (file-only, uncommitted, unverified by build)
+- Changed text-only, no logic: `CustomGameEditor:233` `Clear Piece Block Override` -> `Clear Selected Piece Block Override` (handler `clearSelectedPieceBlockOverride:555`).
+- Re-verified by search at `:233`; manifests hold (`2.0.34`, 17 routes, 60 handlers).
+- Still blocked: compile, regen, crawl, debate, version bump, commit/push (shell down).
+
+## [Unreleased] - 2026-12-22 /loop Selected-Piece scope leg (file-only, uncommitted, unverified by build)
+- Changed text-only, no logic: `CustomGameEditor:221` `Add Block Type` -> `Add New Block Type`; `:245-248` bulk rotation actions now `in Selected Piece` (scope: `getSelectedPiece()` at `:1921,1933,1975,2011`).
+- Re-verified: 5 new labels present; 4x4 grid empty `TextButton:383` is live cell (text in `refreshEditorState`); 17 routes, desktop 17, mobile 5, 60 handlers hold; `VERSION.md` `2.0.34`.
+- Still blocked: Gradle compile + smoke, lockfile regen, live crawl, debate, version bump, commit/push (shell down; checks could not pass).
+
+## [Unreleased] - 2026-12-21 /loop unread-source governance (file-only, no commit)
+- Verified: `IDEAS.md` Tier-2/3 hooks; `DASHBOARD.md` staging-only references; `docs/dashboard.md:29` stale vs `VERSION.md` `2.0.34`; Tier-1 Selected `:222-244`; 17 routes; desktop 17; mobile 5; 60 handlers (24+13+23); lockfile tail `:63` regen-only.
+- Still blocked: shell/CDP outage; no builds/regen/crawl/debate/version/commit/push/deploy.
+
+## [Unreleased] - 2026-12-21 /loop doc-hygiene sync (file-only, no commit)
+- Fixed docs numbering + version sync; preserved 17 routes, 60 handlers, Tier-1 labels, `2.0.34`; shell-gated legs still blocked.
+
+## [Unreleased] - 2026-12-21 /loop Add-New + checkbox leg (file-only, uncommitted, unverified by build)
+- Changed text-only: `CustomGameEditor:238,241,2137` Add-explicit + hint match; `:175-202` 28 checkboxes trimmed; no logic.
+- Re-verified: 17 routes; desktop 17; mobile 5 with labels; 60 handlers (24+13+23, `/simulate` excluded); `VERSION.md` `2.0.34`; Edge `:9222` 200 cache-miss with Muse tab, no debate posted.
+- Still blocked: shell outage; no builds/regen/crawl/version/commit/push/deploy.
+
+## [Unreleased] - 2026-12-21 /loop parity-fix leg (file-only, uncommitted, unverified by build)
+- Changed text-only: `CustomGameEditor:215-220` preset shortcuts now `Apply <Preset>` to match catalog pattern; `:235` `Clear Selected Reward Piece`; `:254` `Clear Selected Rotation Cells`; no logic touched.
+- Verified: 17 routes; desktop 17; mobile 5 with labels; 60 handlers (24+13+23, `/simulate` excluded); `VERSION.md` `2.0.34`; Edge `:9222` 200 with Muse tab present, no debate posted.
+- Still blocked: shell sandbox outage; no builds/regen/crawl/version/commit/push/deploy.
+
+## [Unreleased] - 2026-12-21 loop 29m steady-state (file-only, no commit)
+- Verified by direct read: Tier-1 labels `:207-254`; 17 routes vs desktop 17; 60 handlers (24+13+23); `VERSION.md` `2.0.34`.
+- Still blocked (ordered): sync; status; regen; compile/test; smoke; crawl; debate; version/commit only on green.
+
+## [Unreleased] - 2026-12-21 Catalog/Rotation leg (file-only, unverified by build)
+- Changed: catalog `Save Ruleset to Slot N`; rotation overview `Select/Selected Rotation N`, `, duplicate`, empty-state hint; text-only.
+- Re-verified: 17 routes; 60 handlers (24+13+23). `VERSION.md` `2.0.34`.
+- Still blocked: builds, regen, crawl, debate, commit/push (shell down).
+
+## [Unreleased] - 2026-12-21 loop 29m re-verify (file-only, no commit)
+- Verified by direct read: 17 routes; desktop 17; mobile 5 with labels; 60 handlers (24+13+23); Tier-1 Selected labels; `VERSION.md` `2.0.34`. Clock via turns (shell down).
+- Still blocked (ordered): sync; status; regen; compile/test; smoke; crawl; debate; version/commit only on green.
+
+## [Unreleased] - 2026-12-21 Block/Selected leg (file-only, unverified by build)
+- Changed: `CustomGameEditor:223-231,236-237,250-253` 15 buttons now Selected-explicit; text-only.
+- Re-verified: `App.jsx:38-55` 17 routes; 60 handlers (24+13+23). `VERSION.md` `2.0.34`.
+- Still blocked: builds, regen, crawl, debate, commit/push (shell down).
+
+## [Unreleased] - 2026-12-21 manifest re-verify (file-only, no commit)
+- Verified by direct read: 17 routes, desktop 17, mobile 5 with labels; 60 handlers (24+13+23); Tier-1 Selected labels; `VERSION.md` `2.0.34`. Clock via turns (shell down for `date`).
+- Still blocked: sync/builds/regen/crawl/debate/version/commit/push/deploy.
+
+## [Unreleased] - 2026-12-21 Selected-qualifier leg (file-only, unverified by build)
+- Changed: Scene2D `CustomGameEditor:239-244,249` explicit Selected labels for Piece/Rotation actions; text-only, no logic.
+- Still blocked: Gradle compile + smoke test, version bump, commit/push (shell down; checks could not pass).
+
+## [Unreleased] - 2026-12-21 loop pass (file-only, Edge full-list verified)
+- Verified by fresh read: `App.jsx:39-55` 17 routes; `Navigation.jsx:57-107` desktop 17; `:38-43` mobile 5 Mint/Wallet/DEX/Casino + More->`/manual` with labels + `title`/`aria-label`.
+- Verified by search: 60 handlers (lattice 24 + game-server 13 + supertorrent 23, `/simulate` excluded); Tier-1 `Save Ruleset to Slot 1-3` (`:207,211,213`), `Center All Rotations` (`:245`), Save hints (`:1633,1715`).
+- Verified by full Edge list read: `:9222/json/list` 200 cache miss; Muse tab `74D3612A…` present, thread unknown, no debate posted, no tabs closed, no CDP listeners. Active tail only `game-server/package-lock.json:63` regen-only. `VERSION.md` `2.0.34`. Secrets names-only.
+- Still blocked: shell `sandbox enforcement unavailable` (not retried); no builds, lockfile regen, live crawl, debate post, commit/push, deploy.
+
+## [Unreleased] - 2026-12-21 doc-sync leg (file-only, no commit)
+- Verified by fresh read: `App.jsx:39-55` 17 routes; `Navigation.jsx:57-107` desktop 17, `:38-43` mobile Mint/Wallet/DEX/Casino + More->`/manual` with labels + `title`/`aria-label`.
+- Verified by search: 60 handlers (`go-lattice:105-129` 24 + `go-game-server:181-193` 13 + `go-supertorrent:171-193` 23, `/simulate` excluded); Tier-1 `Save Ruleset to Slot 1-3`, `Import/Share Ruleset`, `Center All Rotations`, `Copy Share Link`.
+- Markers: `frontend/package-lock.json` 0 `<<<<<<<`; tail only `game-server/package-lock.json:62-63` regen-only. Edge `:9222` 200 with Muse tab `74D3612A…`. `VERSION.md` `2.0.34`. Secrets names-only.
+- Still blocked: live `3001/status` probe refused by approval policy; no builds, lockfile regen, live crawl, debate post, commit/push, deploy.
+
+## [Unreleased] - 2026-12-21 route/handler manifest re-verification (no code changes, no version bump)
+- Verified by direct read: `Navigation.jsx:38-43` mobile Mint/Wallet/DEX/Casino + More->`/manual`, each with visible label + `title`/`aria-label`; `:57-107` desktop 17 links cover the `App.jsx` 17-route set.
+- Verified by targeted search: `go-lattice/main.go:105-129` 24 active (`/simulate:107` commented-out excluded); `go-game-server/main.go:181-193` 13; `go-supertorrent/main.go:171-193` 23; total 60.
+- Still blocked with evidence: shell `sandbox enforcement unavailable: windows_elevated setup_required`, command never started, not retried; no git/submodule sync, builds/tests, lockfile regen, Edge CDP crawl, Muse.ai debate post, commit/push, or deploy.
+
+## [Unreleased] - 2026-12-21 file-only re-verification (no code changes, no version bump)
+- Verified by direct read: `VERSION.md` stays `2.0.34`; `bobcoin/frontend/src/App.jsx:39-55` index `/` + 16 named paths = 17 routes.
+- Verified by targeted search: Tier-1 `CustomGameEditor.java` explicit labels (`Save Ruleset to Slot 1-3` `:207,211,213`, `Import Ruleset` `:209`, `Share Ruleset` `:210`, `Center All Rotations` `:245`, `Normalize All Rotations` `:246`, `Delete Slot N` `:1647`, `Copy Share Link` `:1673,1790`, empty-slot Save hints `:1633,1715`; plus `Add Block Type` `:221`, `Remove Selected Block` `:222`, `Set Special Chance` `:230`, `Set Special Frequency` `:231`, `Assign Selected Block to Piece` `:232`, `Clear Piece Block Override` `:233`, `Clear Duplicate Rotations` `:247`, `Clear Empty Rotations` `:248`).
+- Verified by read/search: `bobcoin/frontend/package-lock.json` 0 hits for `<<<<<<<` and 0 hits for `=======`/`>>>>>>>` (clean); `bobcoin/game-server/package-lock.json:62-63` real `=======` + `>>>>>>> 6b18069` tail stands (regen-only, never hand-edit).
+- Secrets names-only: `DEPLOY.md:31` `JULES_API_KEY`; `Wallet.jsx` PASSWORD UI copy; no values copied.
+- Still blocked with evidence: shell `sandbox enforcement unavailable: windows_elevated setup_required`, command never started, not retried; no git/submodule sync, builds/tests, lockfile regen, Edge CDP crawl, Muse.ai debate post, commit/push, or deploy.
+
+## [Unreleased] - 2026-12-21 direct-read re-verification (file-only, shell not retried)
+- Verified by direct read (no code changes, no version bump): `App.jsx:39-55` 17 routes; `Navigation.jsx:57-107` desktop 17, `:38-43` mobile 5 with labels + `title`/`aria-label`; `go-lattice:105-129` 24 active (`/simulate:107` commented-out excluded) + `go-game-server:181-193` 13 + `go-supertorrent:171-193` 23 = 60 handlers.
+- Verified by direct read: `game-server/package-lock.json:62-63` real `=======` + `>>>>>>> 6b18069` tail (regen-only, never hand-edit); `DEPLOY.md:31` name-only; `Wallet.jsx:341,363` UI copy, no values copied; `CHANGELOG/HANDOFF/TODO/ROADMAP` `<<<<<<<` hits are prose mentions, not active markers.
+- Verified follow-up by targeted search: Tier-1 `Save Ruleset to Slot 1-3`, `Import/Share Ruleset`, `Add Block Type`, `Remove Selected Block`, `Center/Normalize All Rotations`, `Clear Duplicate/Empty Rotations`, `Delete Slot N`, `Copy Share Link`; `frontend/package-lock.json` 0 hits for `<<<<<<<`/`=======`/`>>>>>>>` (clean).
+- Still blocked with evidence: shell `sandbox enforcement unavailable: windows_elevated setup_required`, command never started, not retried; no git/submodule sync, builds, game-server lockfile regen, live crawl, debate post, commit/push, or deploy.
+
+## [Unreleased] - 2026-12-21 manifest + consensus leg (file-only, shell-blocked)
+- Verified by read (no code changes, no version bump): frontend 17 routes; backend 60 handlers (24 lattice + 13 game-server + 23 supertorrent); Tier-1 explicit labels re-verified; Tier-2 mobile nav labels + `More` -> `/manual` verified; sitemap absent under `bobcoin/frontend`.
+- Edge `:9222/json/list` reachable; only generic `https://muse.ai/` tab present, no project-specific thread; no debate posted, no tabs closed, no CDP listeners.
+- Still blocked: git/submodule sync, Gradle build/test, live crawl with `[QA-AUDIT-TEST]` payloads, commit/push (checks could not pass).
+
+## [Unreleased] - 2026-12-21 QA sweep leg (file-only, shell-blocked)
+- Verified by read: `App.jsx` 17 routes cross-checked vs desktop nav 17 links and mobile nav 5 items (Mint/Wallet/DEX/Casino/More); `go-lattice` 24 active + `go-game-server` 13 + `go-supertorrent` 23 = 60 handlers (`/simulate` commented-out, excluded).
+- Verified by read: Tier-1 `Save Ruleset to Slot N`, `Previous/Next Block/Piece/Rotation`, `Import/Share Ruleset`, `Center/Normalize All Rotations` present; Tier-2 mobile labels + `title`/`aria-label` present.
+- Markers: `<<<<<<<` 0 hits in bounded sweep (159 files); `>>>>>>>` 1 hit in `bobcoin/game-server/package-lock.json:62-63` (truncated `=======` + `>>>>>>> 6b18069` tail, regen-only, never hand-edit).
+- Secrets: `JULES_API_KEY` confirmed name-only in `DEPLOY.md:31`; `Wallet.jsx` PASSWORD lines are UI copy, not stored secrets; no values copied.
+- Still blocked: live crawl, debate post, builds, commit/push (checks could not pass).
+
+## [2.0.34] - 2026-12-21
+### Validation
+- `./gradlew compileJava` ✅ (0 errors, 6 warnings; Java 21.0.12 LTS, Gradle 8.8).
+- `./gradlew test` ✅ (`BUILD SUCCESSFUL in 8m 31s`; GridLogicTest + ParityTest).
+- `npm run build --prefix bobcoin/frontend` ✅ (built in 2m 18s on regen'd lockfile; marker sweep 0).
+- Edge CDP `:9222/json/list` reachable; Muse.ai tab present; no CDP control channel, so no live route crawl or debate post — E2E QA stays reported/unverified.
+- Notes below marked "unverified by build" / "version bump deferred" describe authoring time; this 2.0.34 release supersedes them with the green checks above.
+### Fixed
+- `bobcoin` merge markers (file-only, unverified by build): cleared empty-side markers in `rust-lattice/src/block.rs` and `validator.rs`, collapsed identical-side markers in `frontend/src/pages/Manual.jsx`, kept both sides in `CHANGELOG.md` vitality/consensus entries, and merged nested `HANDOFF.md` sections with no dropped side (superset kept, duplicate dropped). `frontend/package-lock.json` markers left for regen via install (shell-blocked).
+- Manifest leg (file-only, no code changes): source-derived route manifest (17 frontend paths, 24 go-lattice handlers, 13 go-game-server handlers) and Tier-1 parity label/disabled-state checks recorded in `HANDOFF.md`; live crawl, debate, and commit left shell-blocked.
+### Changed
+- Scene2D `CustomGameEditor`: merged duplicate preset-catalog builders into shared `renderPresetCatalogEntries` renderer with explicit Apply/Save labels.
+- Scene2D `CustomGameEditor`: renamed abbreviated nav buttons and added dynamic grid hints plus disabled Load-slot states for empty presets (unverified by build, version bump deferred).
+- Scene2D `CustomGameEditor`: empty slot rows now state how to enable (`use Save Slot N`); `shareGame` payload failures now report in `summaryLabel`. Hover tooltips closed via always-visible hints to avoid a new unverified UI dependency.
+- Scene2D `CustomGameEditor`: explicit action labels (`Import Ruleset`, `Share Ruleset`, `Load Slot N`/`Delete Slot N`, `Load Ruleset`/`Copy Share Link`/`Delete Entry`) and explicit rotation buttons (`Rotation N: M cells, WxH`). Text-only change, no logic; unverified by build, version bump deferred.
+- Scene2D `CustomGameEditor`: explicit save/geometry labels (`Save Ruleset to Slot N`, `Center All Rotations`, `Normalize All Rotations`, `Clear Duplicate Rotations`, `Clear Empty Rotations`, `Clear Current Rotation`, `Set Special Chance`, `Set Special Frequency`, `Clear Reward Piece`, `Clear Conversion Pairs`); empty-slot hints updated to match. Text-only, no logic; unverified by build, version bump deferred.
+- Docs: added 2026-12-21 file-only gap extraction to `TODO.md`/`ROADMAP.md` (bobcoin merge markers, ROADMAP truncation, Jules-vs-bobsgame scope, Java 21 toolchain, ZK toolchain, mobile nav parity).
+- `bobcoin/TODO.md`: resolved nested merge-conflict markers into clean SP1/cargo-prove, consensus-parity, service-canonical, Solana/ZK, and WASM bullets with no dropped side.
+- Scene2D `CustomGameEditor`: explicit block labels (`Add Block Type`, `Remove Selected Block`, `Assign Selected Block to Piece`, `Clear Piece Block Override`). Text-only, unverified by build, version bump deferred.
+- `bobcoin` mobile nav: icon-only buttons now carry visible text labels plus `title`/`aria-label`, with a `More` link to `/manual`. Text-only, unverified by build.
+- Docs scope: added canonical bobsgame banners to `VISION.md`/`MEMORY.md`/`DEPLOY.md`/`ROADMAP.md`, preserving Jules content as legacy appendix; marked `Queue Telemetry: A` as truncated-superseded without guessing the ending. Text-only, unverified by build, version bump deferred.
+
 ## [2.0.33] - 2026-11-08
 ### Added
 - Configured Gradle `test` source set to include `shared/src/test/java`, enabling automated CI and local execution of shared engine parity test suites.

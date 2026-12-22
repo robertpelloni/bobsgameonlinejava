@@ -1,4 +1,8 @@
-# Vision Document: Jules Task Queue & Autopilot Orchestrator
+# Vision Document: bobsgameonlinejava (canonical) — Jules Autopilot appendix below
+
+> Scope note (2026-12-21, file-only): the canonical project in this checkout is the bobsgame Java/LibGDX puzzle engine plus Scene2D `CustomGameEditor`. The Jules Task Queue material after this banner is preserved as a legacy appendix, not the active vision.
+
+# Appendix — Vision Document: Jules Task Queue & Autopilot Orchestrator
 
 ## 1. Ultimate Goal
 To build the most powerful, over-engineered, and scalable autonomous multi-agent operating system for the "Jules" coding assistant ecosystem. Jules Autopilot exists to solve the underlying bottleneck of AI development: strict rate limits and isolated execution loops.

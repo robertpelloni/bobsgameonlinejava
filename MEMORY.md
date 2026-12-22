@@ -1,4 +1,8 @@
-# Memory Document: Ongoing Observations & Context
+# Memory Document: bobsgameonlinejava (canonical) — Jules appendix below
+
+> Scope note (2026-12-21, file-only): active memory is the Tier-1 Java/LibGDX engine plus Scene2D editor, Tier-2 `bobcoin`/`libs/bobui`, and Tier-3 reference-staging. Jules Go-first notes after this banner are preserved as legacy context.
+
+# Appendix — Memory Document: Ongoing Observations & Context
 
 ## Project State (v3.5.1)
 

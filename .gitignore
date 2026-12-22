@@ -10,3 +10,12 @@ bin/
 *.bak
 backend-go
 backend-go/backend-go
+
+# Build logs + JVM crash dumps (never track)
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# Generated artifacts
+.pi-lens/cache/
+**/.pi-lens/cache/
