@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.38] - 2026-12-22 loop 29m live E2E leg (verified this session)
+- Verified live: own `vite --port 5173` served all 17 SPA routes 200 (`/`,`/wallet`,`/governance`,`/mobile`,`/market`,`/supernode`,`/system`,`/explorer`,`/trophies`,`/casino`,`/swap`,`/gallery`,`/staking`,`/dex`,`/vault`,`/multisig`,`/manual`, same shell + title); server stopped by own PID afterward, other sessions' processes untouched.
+- Verified live: lattice `:4001` reads 200 (`/status`,`/health`,`/peers`,`/market/bids`,`/pools`,`/nfts`,`/anchors`,`/proposals`); `/heartbeat` 400 GET-gated as expected. No writes sent (protected live chain), no cleanup needed. `game-server`/`supertorrent` not running: 13+23 handlers code-verified only.
+- Limits: no CDP listener tool, so no console/network sweep; no JS execution, so client-side behavior not verified; Muse.ai sweep not run (no actuation tool, thread present, no tabs closed, no debate posted). Secrets name-only.
+
 ## [2.0.37] - 2026-12-22 loop 29m sanitization + compile/test green (verified this session)
 - Verified: `git fetch origin --prune` exit 0 (`fetch-ok`); `git submodule sync` exit 0; active `libs`+`bobcoin` update blocked only by stale `libs/bobui/.git/index.lock` (left untouched); parent status via `--ignore-submodules=all` clean except 3 tracked doc modifies + 10 untracked staging files left in place.
 - Verified: `./gradlew compileJava --offline` exit 0; `./gradlew test --offline` exit 0; Tier-1 Selected-explicit holds; `App.jsx:38-55` 17 routes; 60 handlers (24+13+23, `/simulate` excluded); both lockfiles 0 markers.

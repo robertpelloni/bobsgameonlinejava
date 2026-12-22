@@ -335,3 +335,7 @@ For granular tasks and immediate bug fixes, see `TODO.md`.
 ## Loop 29m — 2026-12-22 2.0.37 sanitization + compile/test green (verified this session)
 - Fetch/sync green; compile/test exit 0; Tier-1/17/60/nav hold; Edge 200 with `Chat — Bobbi`, no tabs closed, no debate posted; `:5190`/`:5222` refused, no writes; `Borg :3200` 200 neutral.
 - Blocked: live crawl + cleanup, debate post, deploy; commit/push queued for tracked docs only.
+
+## Loop 29m — 2026-12-22 2.0.38 live E2E leg (verified this session)
+- Live: own `:5173` 17/17 routes 200 (serving only, no JS execution); `:4001` 8 GETs 200 + heartbeat 400 gated, no writes; Edge 200 thread present, no listeners, no debate; Muse.ai sweep not run.
+- Blocked P1: in-browser behavior, backend writes, Muse.ai sweep; deploy gated.

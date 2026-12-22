@@ -380,3 +380,7 @@
 ## Loop 29m — 2026-12-22 2.0.37 sanitization + compile/test green (verified this session, commit/push next)
 - [x] Verified: `git fetch origin --prune` exit 0; `git submodule sync` exit 0; `libs/bobui` lock + `OgmoEditor3-CE` corrupt tree left untouched; `./gradlew compileJava --offline` exit 0; `./gradlew test --offline` exit 0; Tier-1/17/60/nav re-held; Edge `:9222` 200 with `Chat — Bobbi` present, no tabs closed, no debate posted; `:5190`/`:5222` refused, no writes; `Borg :3200` 200 neutral.
 - [ ] Next: commit tracked docs + `VERSION.md` 2.0.37 + `CHANGELOG.md` + `docs/dashboard.md` only (leave untracked staging files); push `autopilot/loop-29m-2.0.34`; live crawl + debate + deploy stay blocked.
+
+## Loop 29m — 2026-12-22 2.0.38 live E2E leg (verified this session, commit/push next)
+- [x] Verified live: own vite `:5173` 17/17 routes 200, stopped by own PID; lattice `:4001` 8 GETs 200 + `/heartbeat` 400 gated; no writes, no cleanup needed; Edge 200 with `Chat — Bobbi` present, no tabs closed, no listeners, no debate posted.
+- [ ] Next: commit tracked docs + `VERSION.md` 2.0.38; push branch; remaining P1 (in-browser behavior, backend writes, Muse.ai sweep) + deploy stay blocked.

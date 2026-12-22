@@ -1,5 +1,13 @@
 # Session Handoff
 
+## Handoff - 2026-12-22 (/loop 29m 2.0.38 live E2E leg, verified this session)
+### Verified deltas (this session)
+- `VERSION.md` `2.0.38`; `docs/dashboard.md:29` `2.0.38` matches canonical.
+- Frontend live: own vite `bobcoin/frontend` on `:5173` (BelowNormal, PID-tracked) served 17/17 routes 200 with `Lattice Arcade Sovereign Network` shell; stopped afterward by own PID only (`28092`); `:4173` preview and `:4001` lattice left running untouched.
+- Backend live reads: `:4001` `/status` 200 (online, 24119 blocks), `/health` 200 (healthy), `/peers` 200 (`{}`), `/market/bids` 200, `/pools` 200, `/nfts` 200, `/anchors` 200, `/proposals` 200; `/heartbeat` 400 GET-gated as expected. No POST writes sent to the protected live chain, so no cleanup needed.
+- Edge: `:9222/json/list` 200, `Chat — Bobbi` thread `841f6c0d-2015-4b6a-8c8f-d60831b05252` present, no tabs closed, no debate posted, no CDP listeners attached (no listener tool).
+- Left for Robert: stale `libs/bobui/.git/index.lock` (0 bytes, 12/3) + `references/OgmoEditor3-CE` unreadable git tree; `game-server`/`supertorrent` live probes blocked (services not running); Muse.ai sweep not run; deploy gated on checks + 2-model consensus. Secrets name-only.
+
 ## Handoff - 2026-12-22 (/loop 29m 2.0.37 sanitization + compile/test green, verified this session)
 ### Verified deltas (this session)
 - `VERSION.md` `2.0.37`; `docs/dashboard.md:29` `2.0.37` matches canonical.
