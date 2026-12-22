@@ -1,6 +1,12 @@
 # Session Handoff
 
-## Handoff - 2026-12-22 (green leg, 2.0.35, unpushed)
+## Handoff - 2026-12-22 (green leg, 2.0.35, pushed)
+### Push record (executed)
+- `3877401` v2.0.35 (11 files) + merge `9151a8e` (origin/main +7 docs-only, `.gitignore` superset kept) pushed to `origin/autopilot/loop-29m-2.0.34` (new branch, PUSH_EXIT:0); post-merge `./gradlew compileJava` exit 0.
+- Stale `.git/index.lock` (Dec 7, 0 bytes, no live writer; named PID 109172 proven `git fsmonitor--daemon`, not a holder) removed; no process killed.
+- Fresh probes: Edge 33 tabs, Muse.ai tab still generic (`(3) Chat — Bobbi`, no project thread, no debate posted, no tabs closed); `:3200/dashboard` 200; `:5222/`, `:4001/status` refused — live crawl + debate stay blocked.
+
+## Handoff - 2026-12-22 (green leg, 2.0.35, unpushed — superseded by push record above)
 ### Verified deltas (executed)
 - `./gradlew compileJava` exit 0; `./gradlew test` exit 0; both lockfiles 0 markers; 17 routes (`App.jsx:38-55`); 60 handlers (24+13+23, `/simulate` excluded); Tier-1 Selected-explicit holds, 0 bare-shorthand `TextButton` hits.
 - Edge `:9222/json/list` 31 tabs incl Muse.ai `(1) Chat — Bobbi` (`C77D49B4`, `https://muse.ai/`), no tabs closed, no debate posted (no project-specific thread); `:3200/dashboard` 200; `:5222/`, `:5190/`, `:4001/status` refused (000) — live crawl blocked, no writes sent.

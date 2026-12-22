@@ -280,4 +280,5 @@
 ## Loop 29m — 2026-12-22 green leg (compile+test exit 0, version 2.0.35, unpushed)
 - [x] Verified: `./gradlew compileJava` exit 0; `./gradlew test` exit 0; both lockfiles 0 markers; 17 routes; 60 handlers (24+13+23); Tier-1 Selected-explicit holds, 0 bare-shorthand hits.
 - [x] Edge `:9222/json/list` 31 tabs incl Muse.ai `(1) Chat — Bobbi` (`C77D49B4`), no tabs closed, no debate posted (no project thread); `:3200/dashboard` 200; `:5222/`, `:5190/`, `:4001/status` refused — live crawl blocked, no writes sent; secrets name-only.
-- [ ] Ordered: merge origin/main +7 docs-only, commit 2.0.35, push; debate + live crawl stay blocked (no thread, no local services).
+- [x] Done: merged origin/main +7 docs-only, committed 2.0.35 (`3877401`) + merge (`9151a8e`), pushed to `origin/autopilot/loop-29m-2.0.34` (PUSH_EXIT:0); post-merge compile exit 0.
+- [ ] Still blocked: debate (no project thread) + live crawl (no local services on `:5222/:4001`); no deploy (needs 2-model consensus).
