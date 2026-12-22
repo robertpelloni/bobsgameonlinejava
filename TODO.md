@@ -361,3 +361,22 @@
 ## Loop 29m — 2026-12-22 restore-check leg (no shell re-run, no commit)
 - [x] Baseline re-held: `CustomGameEditor:207-210`; `2.0.36` preserved; 17 + 60 + nav preserved.
 - [ ] Restore blocked: sync/builds/crawl/debate/version/commit/push/deploy stay for Robert.
+
+## Loop 29m — 2026-12-22 current pass (file-verified + Edge read-only, no commit)
+- [x] Verified: `VERSION.md` `2.0.36`; `CustomGameEditor:207-254` Selected-explicit holds; `App.jsx:38-55` 17 routes; `Navigation.jsx:38-43` mobile 5 labeled + desktop 17 covering all 17; lattice 24 (`:105-129`, `/simulate:107` excluded) + game-server 13 (`:181-193`) + supertorrent 23 (`:171-193`) = 60 handlers; both lockfiles 0 `<<<<<<<` hits; `DEPLOY.md:31` name-only, no values copied.
+- [x] Edge `:9222/json/list` 200 this pass (cache-hit) with frontend `http://127.0.0.1:5190/` tab + generic Muse.ai `C77D49B4` tab present, no tabs closed, no debate posted, no CDP listeners; `:5190/` fetch refused `os error 10061` — live crawl not claimed, no `[QA-AUDIT-TEST]` writes, no cleanup needed.
+- [ ] Still blocked: shell `sandbox enforcement unavailable: windows_elevated setup_required` (probed this pass, command never started, not retried further); git/submodule sync, builds/tests, lockfile regen, live crawl with `[QA-AUDIT-TEST]` + cleanup, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 follow-up probe leg (no commit)
+- [x] Re-verified this leg: `VERSION.md` `2.0.36`; Tier-1 `CustomGameEditor:207-210` Save/Load Slot 1 + Import/Share; `App.jsx:38-55` 17 routes (index + 16 named). 60 handlers reported from prior full scoped pass (not re-read this leg).
+- [x] Shell probed once this leg: still `sandbox enforcement unavailable: windows_elevated setup_required`, never started, no further retry. Edge `:9222/json/list` 200 cache-hit (frontend `:5190/` + generic Muse.ai `C77D49B4` tabs, no tabs closed, no debate posted, no CDP listeners); `:5190/` refused `os error 10061`, so no live crawl, no `[QA-AUDIT-TEST]` writes, no cleanup needed.
+- [ ] Still blocked: git/submodule sync, Gradle compile/test, regen, live crawl + cleanup, Muse.ai debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 docs-governance persistence (no commit, no version bump)
+- [x] Verified: `2.0.36` freeze holds; Tier-1 207-254, 17 routes, 60 handlers, nav parity; both lockfiles 0 markers; Edge 200 with project thread `841f...` present, no tabs closed, no debate posted; `:5190/` refused, `:5222/` denied — no writes.
+- [x] Placeholder credential locations in `docker-compose.yml` noted for Robert vault/rotation, no values copied; `DEPLOY.md:31` name-only.
+- [ ] Still blocked: sync, builds/tests, live crawl + cleanup, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 2.0.37 sanitization + compile/test green (verified this session, commit/push next)
+- [x] Verified: `git fetch origin --prune` exit 0; `git submodule sync` exit 0; `libs/bobui` lock + `OgmoEditor3-CE` corrupt tree left untouched; `./gradlew compileJava --offline` exit 0; `./gradlew test --offline` exit 0; Tier-1/17/60/nav re-held; Edge `:9222` 200 with `Chat — Bobbi` present, no tabs closed, no debate posted; `:5190`/`:5222` refused, no writes; `Borg :3200` 200 neutral.
+- [ ] Next: commit tracked docs + `VERSION.md` 2.0.37 + `CHANGELOG.md` + `docs/dashboard.md` only (leave untracked staging files); push `autopilot/loop-29m-2.0.34`; live crawl + debate + deploy stay blocked.

@@ -1,5 +1,55 @@
 # Session Handoff
 
+## Handoff - 2026-12-22 (/loop 29m 2.0.37 sanitization + compile/test green, verified this session)
+### Verified deltas (this session)
+- `VERSION.md` `2.0.37`; `docs/dashboard.md:29` `2.0.37` matches canonical.
+- Git: `git fetch origin --prune` exit 0 (`fetch-ok`); `git submodule sync` exit 0; branch `autopilot/loop-29m-2.0.34` at `a13caf2`; `origin/main` docs-only freeze (`bobsgameonlinejava` port-source only, canonical build `bobsgameweb`) not merged this leg; `references/OgmoEditor3-CE` corrupt tree breaks recursive status (parent uses `--ignore-submodules=all`); stale `libs/bobui/.git/index.lock` blocks active update, left untouched.
+- Build: `./gradlew compileJava --offline` exit 0; `./gradlew test --offline` exit 0 (this session, escalated shell).
+- Manifests: Tier-1 `CustomGameEditor` Selected-explicit; `App.jsx:39-55` 17 routes; `Navigation` mobile 5 + desktop 17; 60 handlers (24+13+23, `/simulate` excluded); both lockfiles 0 markers.
+- Edge: `:9222/json/list` 200 with `Chat — Bobbi` thread `841f6c0d-2015-4b6a-8c8f-d60831b05252` present, no tabs closed, no debate posted, no CDP listeners; `:5190`/`:5222` refused `10061`, no live crawl, no `[QA-AUDIT-TEST]` writes; `Borg :3200/dashboard` 200 neutral (0 servers/sessions). Secrets name-only.
+### Still blocked / for Robert
+- Live E2E crawl + `[QA-AUDIT-TEST]` cleanup (no reachable frontend); Muse.ai debate post (no actuation tool, needs Robert identity + 2-model consensus); `libs/bobui` lock + `OgmoEditor3-CE` corrupt tree; deploy (needs checks + consensus).
+
+## Handoff - 2026-12-22 (/loop 29m file-verified + Edge read-only, no commit, no version bump)
+### Verified deltas (this pass)
+- `VERSION.md` `2.0.36`; `docs/dashboard.md:29` `2.0.36` matches canonical.
+- Tier-1 `src/main/java/com/bobsgame/client/engine/game/gui/customGameEditor/CustomGameEditor.java:207-254` Selected-explicit holds (direct read, correct path).
+- `bobcoin/frontend/src/App.jsx:38-55` index + 16 named = 17 routes; `Navigation.jsx:38-43` mobile 5 labeled + conditional Install + desktop 17 covering all 17 (direct read).
+- Backend 60 handlers by scoped `HandleFunc` search: lattice 24 (`go-lattice/main.go:105-129`, `/simulate:107` commented-out excluded) + game-server 13 (`:181-193`) + supertorrent 23 (`:171-193`).
+- Markers: 0 `<<<<<<<` hits in `bobcoin/frontend` + `bobcoin/game-server`; 0 `>>>>>>>` hits in same scope this pass.
+- Edge `:9222/json/list` 200 cache-miss: `frontend http://127.0.0.1:5190/` + `frontend http://127.0.0.1:5222/` + `Borg http://127.0.0.1:3200/dashboard/tests` + `Chat — Bobbi https://muse.ai/thread/841f6c0d-2015-4b6a-8c8f-d60831b05252` present, no tabs closed, no debate posted, no CDP listeners.
+- `:5190/` fetch refused `os error 10061`, so no live crawl, no `[QA-AUDIT-TEST]` writes, no cleanup needed; secrets name-only, no values copied.
+### Still blocked (not retried beyond allowed reads)
+- Shell `muse.powershell` fails before start (`sandbox enforcement unavailable: windows_elevated setup_required`, probed once this session); no git/submodule sync, builds/tests, regen, smoke.
+- Live E2E, Muse.ai debate post as Robert, version bump, commit/push, deploy (gated on green checks + 2-model consensus).
+
+## Handoff - 2026-12-22 (loop continue, file-verified + Edge read-only, no commit)
+### Verified deltas (this pass)
+- `VERSION.md` `2.0.36`; `docs/dashboard.md:29` `2.0.36` matches canonical version.
+- Tier-1 `CustomGameEditor.java:207-254` Selected-explicit re-read holds (`Save Ruleset to Slot 1-3`, `Load Ruleset from Slot 1-3`, `Import/Share Ruleset`, Selected block/piece/rotation labels); `App.jsx:38-55` index + 16 named = 17 routes; `Navigation.jsx:38-43` mobile 5 labeled with `title`/`aria-label` + desktop 17 covering all 17.
+- Handlers by scoped `HandleFunc` search: lattice 24 active (`go-lattice/main.go:105-129`, `/simulate:107` excluded) + game-server 13 (`:181-193`) + supertorrent 23 (`:171-193`) = 60; `<<<<<<<` 0 hits in `bobcoin/game-server` + `bobcoin/frontend`.
+- Edge `:9222/json/list` 200 cache-hit; frontend `:5190/` + `:5222/` + `Borg :3200/dashboard/tests` + Muse.ai `Chat — Bobbi` thread `841f6c0d-2015-4b6a-8c8f-d60831b05252` present, no tabs closed, no debate posted, no CDP listeners.
+### Still blocked
+- Shell `sandbox enforcement unavailable` (not retried beyond probe); no git/submodule sync, builds/tests, regen, live crawl with `[QA-AUDIT-TEST]` + cleanup, debate post as Robert, version bump, commit/push, deploy.
+
+## Handoff - 2026-12-22 (follow-up probe leg, no commit)
+### Verified deltas (this leg)
+- `VERSION.md` `2.0.36`; Tier-1 `CustomGameEditor:207-210` Save/Load Slot 1 + Import/Share re-read; `App.jsx:38-55` 17 routes re-read (index + 16 named). 60 handlers reported from prior full scoped pass (24+13+23, `/simulate` excluded), not re-read this leg.
+- Shell probed once: `sandbox enforcement unavailable: windows_elevated setup_required`, never started, no further retry. Edge `:9222/json/list` 200 cache-hit (frontend `:5190/` + generic `C77D49B4` tabs, no tabs closed, no debate posted, no CDP listeners); `:5190/` refused `os error 10061`, so no live crawl, no `[QA-AUDIT-TEST]` writes, no cleanup needed.
+### Still blocked
+- Git/submodule sync, Gradle compile/test, regen, live crawl + cleanup, Muse.ai debate post (no project thread, no posts as Robert), version bump, commit/push, deploy (gated on green checks + 2-model consensus).
+
+## Handoff - 2026-12-22 (current loop pass, file-verified + Edge read-only, no commit)
+### Verified deltas (this pass)
+- `VERSION.md` `2.0.36` preserved; Tier-1 `CustomGameEditor:207-254` Selected-explicit re-read holds (`Save Ruleset to Slot 1-3`, `Load Ruleset from Slot 1-3`, `Import/Share Ruleset`, Selected piece/rotation labels); `App.jsx:38-55` 17 routes (index + 16 named); `Navigation.jsx:38-43` mobile 5 labeled + desktop 17 covering all 17.
+- Handlers by scoped search this pass: lattice 24 (`go-lattice/main.go:105-129`, `/simulate:107` commented-out excluded) + game-server 13 (`:181-193`) + supertorrent 23 (`:171-193`) = 60; both lockfiles 0 `<<<<<<<` hits by targeted search; `DEPLOY.md:31` name-only, no values copied.
+- Edge read-only this pass: `:9222/json/list` 200 cache-hit with frontend `http://127.0.0.1:5190/` tab + generic Muse.ai `C77D49B4` tab present, no tabs closed, no debate posted, no CDP listeners (no actuation tool); `:5190/` fetch refused `os error 10061`, so no live crawl, no `[QA-AUDIT-TEST]` writes, no cleanup needed.
+### Still blocked (exact, not retried further)
+- Shell: `muse.powershell` fails before start (`sandbox enforcement unavailable: windows_elevated setup_required`), probed once this pass; no git/submodule sync, builds/tests, lockfile regen.
+- Live crawl + debate: no CDP listener tool, no project-specific Muse.ai thread, no posts under Robert's identity; version bump, commit/push, deploy stay gated (no green checks, no 2-model consensus).
+### Tiers
+- Tier-1 Java/LibGDX + Scene2D editor; Tier-2 `bobcoin` + `libs/bobui`; Tier-3 `references/*` staging-only, no build cycles.
+
 ## Handoff - 2026-12-22 (/loop 29m shell-restore leg, compile+test green, no version bump)
 ### Verified deltas (this pass)
 - Shell restored via escalation: `compileJava` exit 0 (6 deprecation warnings, pre-existing); `test` exit 0; `fetch origin` OK (0 behind, 5+ ahead on `autopilot/loop-29m-2.0.34`); submodule sync OK except stale `libs/bobui/.git/index.lock` (2026-12-03, no git proc running, left untouched per safety rule).
@@ -953,3 +1003,12 @@ This session focused on modernizing the internal Swing-based Editor tools (`Spri
 - Preserved: 17 routes + 60 handlers; Tier-1 labels; `VERSION.md` `2.0.34`; Edge 200 with Muse.ai tab present.
 ### Still blocked
 - Sync, builds/tests, regen, live crawl, debate, version/commit only on green.
+
+## Handoff - 2026-12-22 (/loop 29m docs-governance persistence, file-only, no commit)
+### Verified deltas (read-only, no tabs closed, no secrets values)
+- `VERSION.md` `2.0.36` preserved; `docs/dashboard.md:29` `2.0.36` matches; no version bump.
+- Tier-1 `CustomGameEditor:207-254` Selected-explicit re-held; `App.jsx:38-55` 17 routes; `Navigation` mobile 5 + desktop 17; handlers 24+13+23=60 (`/simulate` excluded).
+- Lockfiles 0 markers in bounded search; placeholder credential locations in `docker-compose.yml` noted for vault/rotation; `DEPLOY.md:31` name-only.
+- Edge `:9222/json/list` 200 cache-miss with project thread `Chat — Bobbi` (`thread/841f6c0d-2015-4b6a-8c8f-d60831b05252`) + frontend `:5190/` + `:5222/` tabs present; no tabs closed, no debate posted, no CDP listeners; `:5190/` refused `10061`, `:5222/` denied — no live crawl, no `[QA-AUDIT-TEST]` writes, no cleanup needed.
+### Still blocked
+- Shell `windows_elevated setup_required` (never started); sync/builds/tests/regen/crawl/debate/version/commit/push/deploy stay gated. Robert decides.

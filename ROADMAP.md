@@ -317,3 +317,21 @@ For granular tasks and immediate bug fixes, see `TODO.md`.
 ## Loop 29m — 2026-12-22 restore-check leg (no shell re-run, no commit)
 - Baseline re-held: `CustomGameEditor:207-210` Save/Load Slot 1 + Import/Share; `2.0.36` preserved; 17 routes + 60 handlers + nav parity preserved from prior legs.
 - Restore outcome: shell and Edge not restorable from allowed reads; sync/builds/crawl/debate/version/commit/push/deploy stay blocked for Robert.
+
+## Loop 29m — 2026-12-22 current pass (file-verified + Edge read-only, no commit)
+- Verified: `VERSION.md` `2.0.36`; Tier-1 `CustomGameEditor:207-254` Selected-explicit; 17 routes (`App.jsx:38-55`); nav mobile 5 + desktop 17; 60 handlers (lattice 24 active + game-server 13 + supertorrent 23, `/simulate:107` excluded); both lockfiles 0 markers; secrets name-only (`DEPLOY.md:31`).
+- Edge this pass: `:9222/json/list` 200 cache-hit, frontend `:5190/` tab + generic Muse.ai `C77D49B4` tab present, no tabs closed, no debate posted, no CDP listeners; `:5190/` fetch refused `os error 10061`, so no live crawl, no `[QA-AUDIT-TEST]` writes, no cleanup needed.
+- Still blocked: shell elevation failure (probed this pass, never started, no further retry); git/submodule sync, builds/tests, regen, live crawl + cleanup, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 follow-up probe leg (no commit)
+- Re-verified: `2.0.36`, Tier-1 `207-210`, 17 routes (`App.jsx:38-55`); 60 handlers reported from prior full pass.
+- Shell probed once (still `windows_elevated setup_required`, never started); Edge `:9222` 200 cache-hit, `:5190/` refused `os error 10061`; no tabs closed, no debate posted, no writes, no cleanup needed.
+- Still blocked: sync, Gradle compile/test, regen, live crawl + cleanup, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 docs-governance persistence (no commit, no version bump)
+- `2.0.36` freeze holds; Tier-1/17/60/nav manifests re-held; Edge 200 read-only with project thread present; no live crawl, no debate post.
+- Still blocked: shell-gated sync/builds/crawl/debate/commit/push/deploy.
+
+## Loop 29m — 2026-12-22 2.0.37 sanitization + compile/test green (verified this session)
+- Fetch/sync green; compile/test exit 0; Tier-1/17/60/nav hold; Edge 200 with `Chat — Bobbi`, no tabs closed, no debate posted; `:5190`/`:5222` refused, no writes; `Borg :3200` 200 neutral.
+- Blocked: live crawl + cleanup, debate post, deploy; commit/push queued for tracked docs only.

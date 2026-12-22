@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.37] - 2026-12-22 loop 29m sanitization + compile/test green (verified this session)
+- Verified: `git fetch origin --prune` exit 0 (`fetch-ok`); `git submodule sync` exit 0; active `libs`+`bobcoin` update blocked only by stale `libs/bobui/.git/index.lock` (left untouched); parent status via `--ignore-submodules=all` clean except 3 tracked doc modifies + 10 untracked staging files left in place.
+- Verified: `./gradlew compileJava --offline` exit 0; `./gradlew test --offline` exit 0; Tier-1 Selected-explicit holds; `App.jsx:38-55` 17 routes; 60 handlers (24+13+23, `/simulate` excluded); both lockfiles 0 markers.
+- Limits: `:5190`/`:5222` refused `os error 10061`, so no live crawl, no `[QA-AUDIT-TEST]` writes, no cleanup needed; `Borg :3200/dashboard` 200 neutral placeholders (0 servers/sessions); Edge `:9222` 200 with `Chat — Bobbi` thread present, no tabs closed, no debate posted, no CDP listeners. Secrets name-only, no values copied.
+
 ## [2.0.36] - 2026-12-22 loop green leg (compile+test exit 0, file-only docs)
 - Verified: `./gradlew compileJava` exit 0; `./gradlew test` exit 0; fetch origin OK (HEAD 5 ahead, 0 behind); submodule sync OK; `VERSION.md` `2.0.36`.
 - Preserved: README freeze (no feature edits); `CustomGameEditor:207-254` Selected-explicit; `App.jsx:38-55` 17 routes; `Navigation` mobile 5 + desktop 17; `BobsGameClient:7` Netty 4; lockfile clean window.
