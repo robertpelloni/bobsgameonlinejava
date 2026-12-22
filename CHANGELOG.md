@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.36] - 2026-12-22 loop green leg (compile+test exit 0, file-only docs)
+- Verified: `./gradlew compileJava` exit 0; `./gradlew test` exit 0; fetch origin OK (HEAD 5 ahead, 0 behind); submodule sync OK; `VERSION.md` `2.0.36`.
+- Preserved: README freeze (no feature edits); `CustomGameEditor:207-254` Selected-explicit; `App.jsx:38-55` 17 routes; `Navigation` mobile 5 + desktop 17; `BobsGameClient:7` Netty 4; lockfile clean window.
+- Limits: Edge `:9222` 200 with generic Muse.ai tab only, no project thread, no posts, no tabs closed, no CDP listeners; `:5222`/`:3200` fetch denied by policy — full interactive E2E with `[QA-AUDIT-TEST]` NOT claimed.
+
 ## [Unreleased] - 2026-12-22 Netty-preserve + Edge file-path QA (file-only, no commit)
 - Preserved Netty 4 Channel imports + zero `bool` in puzzle; verified 17 routes + 60 handlers; Edge `:9222` 200 with Muse.ai tab present, no debate posted; `:5222`/`:3200` fetch denied; no version bump.
 

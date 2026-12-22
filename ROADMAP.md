@@ -267,3 +267,8 @@ For granular tasks and immediate bug fixes, see `TODO.md`.
 - Verified: 17 routes + 60 handlers (24+13+23, `/simulate` excluded); Tier-1 labels hold; `VERSION.md` `2.0.35`.
 - Edge `:9222/json/list` 200 via fetch with generic Muse.ai tab present, no tabs closed, no debate posted; `:5222`/`:3200` fetch denied — live crawl not claimed.
 - Still blocked: shell sync/builds/tests/regen, live crawl with cleanup, debate, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 frozen-reference verify (no commit, no version bump)
+- README freeze honored (port-source reference only, canonical build is `bobsgameweb`); Tier-1 Java + Tier-2 `bobcoin`/`bobui` mapped, Tier-3 `references/*` (`update=none`) staging only.
+- Fresh verified: `CustomGameEditor:207-254` Selected-explicit; `App.jsx:38-55` 17 routes; `Navigation` mobile 5 + desktop 17; `BobsGameClient:7` Netty 4; lockfile clean window; `VERSION.md` `2.0.35`.
+- Edge 200 with generic Muse.ai tab only; no debate posted, no tabs closed, no CDP listeners. Still blocked: fetch/merge, builds/tests, live crawl, debate, version/commit/push, deploy.

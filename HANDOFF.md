@@ -1,5 +1,13 @@
 # Session Handoff
 
+## Handoff - 2026-12-22 (/loop 29m frozen-reference verify, no commit, no version bump)
+### Verified deltas (read-only, this pass)
+- README freeze honored: Java engine is port-source reference only; no feature edits. `CustomGameEditor:207-254` Selected-explicit re-read holds; `BobsGameClient.java:7` Netty 4 `io.netty.channel.Channel` holds.
+- `App.jsx:38-55` 17 routes (index + 16); `Navigation:38-43` mobile 5 labeled + desktop 17; `go-lattice:105-129` partial with `/simulate:107` excluded; `game-server/package-lock:55-68` clean window, marker search 0 hits; `VERSION.md` `2.0.35`.
+- Edge `:9222/json/list` 200, Muse.ai `C77D49B4` generic present, no project thread, no posts, no tabs closed, no CDP listeners. 10 untracked staging files left in place.
+### Still blocked
+- No git fetch/merge, builds/tests, regen, live crawl with `[QA-AUDIT-TEST]` + cleanup, debate post, version bump, commit/push, deploy. No deploy (needs checks + 2-model consensus).
+
 ## Handoff - 2026-12-22 (/loop 29m Netty-preserve + Edge file-path QA, no commit)
 ### Verified deltas (read-only, this pass)
 - Preserved: `BobsGameClient.java:7` + `BobsGameServer.java:5` `io.netty.channel.Channel`; 0 `org.jboss.netty` in `net/`; 0 `bool` in `puzzle/`; `VERSION.md` `2.0.35`; stale logs ignored.

@@ -301,3 +301,8 @@
 - [x] Verified: `App.jsx:38-55` 17 routes; lattice 24 (`:105-129`, `/simulate:107` excluded) + game-server 13 (`:181-193`) + supertorrent 23 (`:171-193`) = 60; Tier-1 `Save Ruleset to Slot 1-3`, `Import/Share Ruleset`, `Center All Rotations`, `Clear Duplicate/Empty Rotations`, `Copy History Share Link` hold; `VERSION.md` `2.0.35`.
 - [x] Edge file-path: `:9222/json/list` 200 via fetch, Muse.ai `C77D49B413F3215864274AF14F43EDBA` (`Chat — Bobbi`, `https://muse.ai/`) present, generic thread, no tabs closed, no debate posted, no CDP listeners; `:5222/` + `:3200/dashboard` fetch denied by network policy — live crawl not claimed.
 - [ ] Still blocked: shell sync/builds/tests/regen, live crawl with `[QA-AUDIT-TEST]` + cleanup, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 frozen-reference verify (no commit, no version bump)
+- [x] README freeze honored; no feature edits. Fresh read: `CustomGameEditor:207-254`, `App.jsx:38-55` 17, `Navigation` 5+17, `BobsGameClient:7` Netty 4, lockfile clean window, `VERSION.md` `2.0.35`.
+- [x] Edge 200, generic Muse.ai tab only, no posts/tabs closed/listeners. 10 untracked staging files left in place, named in status.
+- [ ] Still blocked: fetch/merge, builds/tests, live crawl, debate, version bump, commit/push (checks could not pass), deploy (needs checks + 2-model consensus).
