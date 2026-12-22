@@ -1,5 +1,18 @@
 # Session Handoff
 
+## Handoff - 2026-12-22 (/loop exhaustive browser E2E: 4 defects found + fixed + live-verified, P0/P1/P2 below)
+### Verified deltas (this pass, agent-browser against live :5222 + :4001/:8000/:3001)
+- P0 fixed: `Wallet.jsx` missing 15 state declarations + `entropyRef` + `handleRestore` (`keypair is not defined` crash) + null guards on `publicKey`/`mnemonic` reads; page now renders, generates a wallet end-to-end, persists across reload.
+- P0 fixed: `Manual.jsx` missing `import { useState }` (`useState is not defined` crash); page renders, 0 errors.
+- P1 fixed: `go-lattice` had no CORS headers (browser fetches to `:4001` blocked; Governance/DEX `Failed to fetch`); added `withCORS` mirroring game-server/supertorrent; `Access-Control-Allow-Origin: *` now present, proposals/pools load live.
+- P0 build fixed: `go-game-server/main.go:637` duplicated `allSame` block (`no new variables on left side of :=`); removed duplicate; `go build` + `go vet` + `go test` (8.7s) green; supertorrent tests green (4.2s); lattice tests pending at write time.
+- P1 found (fixed): decorative `.scanline` overlay in `Layout` footer intercepted pointer events and swallowed button clicks; added `pointer-events: none` (zero visual change).
+- P2 noted: silent-return guards (market empty-bid, wallet non-positive amount) give no feedback; wallet send button now honestly disabled below 1 BOB with explanatory title.
+- Live QA: 17/17 routes render with title; mobile 390x844 viewport shows labeled bottom nav (Mint/Wallet/DEX/Casino + More manual); contacts add/list/USE/delete cycle passes with zero POSTs; DEX preview recomputes client-side; swap/market guards produce zero chain writes; order book reads back empty.
+- CORRECTION to prior legs: the per-route `ERRORS=0/CERR=0` crawl matrix was a measurement artifact (wrong JSON keys); real errors were captured in the follow-up sweep above. NETFAIL counts were transient pre-supertorrent polling + navigation-aborted retries; steady state with all backends up is clean.
+### Still blocked / unverified
+- Wallet `INSUFFICIENT FUNDS` alert and swap/market valid-submit paths not exercised live (zero balance by design; valid submits would chain-write). Muse.ai sweep not run (generic tab only, no project thread, no posts as Robert). Deploy needs 2-model consensus. OgmoEditor3-CE repair Robert-gated. Secrets name-only.
+
 ## Handoff - 2026-12-22 (/loop 29m live smoke: 17/17 routes + 10 lattice reads 200, pushed)
 ### Verified deltas (this pass)
 - Commit `01b51b2` pushed to `origin/autopilot/loop-29m-2.0.34` (4 doc files, secret-scan clean, untracked staging files left in place).

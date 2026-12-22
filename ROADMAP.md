@@ -2,6 +2,10 @@
 
 > Scope note (2026-12-21, file-only): canonical roadmap is the Tier-1/2/3 gap extraction at the bottom. The Jules milestone list after this banner is preserved as legacy context.
 
+## Loop 29m — 2026-12-22 exhaustive browser E2E (fixes live-verified)
+- Tier 1: labels hold, no Java changes. Tier 2: 4 crashing/network defects fixed in `bobcoin` (Wallet/Manual/CORS/game-server build) + scanline overlay fix; all verified live in agent-browser.
+- Tier 3: staging-only, no builds. QA: 17/17 routes + mobile viewport + form cycles per HANDOFF matrix; prior ERRORS=0 crawl corrected as artifact; Muse.ai sweep still blocked; deploy needs consensus; Ogmo repair Robert-gated.
+
 ## Loop 29m — 2026-12-22 live smoke leg (commit 01b51b2 pushed)
 - Tier 1: labels hold, no code changes. Tier 2: lattice `:4001` 10 read endpoints 200 + vite `:5222` 17/17 routes 200 (serve-check only); both servers stopped by own PID with artifacts cleaned. Tier 3: staging-only, no builds.
 - QA: Edge 120 tabs, 1 generic Muse tab, no project thread, no CDP listeners; full interactive E2E + Muse.ai sweep stay blocked; deploy needs 2-model consensus; Ogmo repair Robert-gated.

@@ -1,5 +1,11 @@
 # TODO: Short-Term Tasks & Fixes
 
+## Loop 29m — 2026-12-22 exhaustive browser E2E (fixes live-verified, commit pending lattice tests)
+- [x] Fixed P0: `Wallet.jsx` state declarations + null guards + `handleRestore`; `Manual.jsx` react import; wallet generates + persists, both pages 0 errors.
+- [x] Fixed P1: `go-lattice` CORS middleware; `go-game-server` duplicate-block build break; `.scanline` pointer-events; wallet send disabled-state honesty.
+- [x] Live: 17/17 routes, mobile viewport nav, contacts cycle (zero POSTs), DEX preview, swap/market guards (zero writes), order-book read-back.
+- [ ] Still blocked: valid-submit paths (would chain-write), Muse.ai sweep (no thread), deploy (2-model consensus), Ogmo repair (Robert).
+
 ## Loop 29m — 2026-12-22 live smoke leg (commit 01b51b2 pushed, serve-check only)
 - [x] Live: lattice `:4001` `/status` online + `/health` healthy + `/peers`, `/market/bids`, `/pools`, `/nfts`, `/anchors`, `/proposals`, `/blocks` all 200; `/heartbeat` 400 GET-gated as expected; binary + test DB removed, own PID stopped.
 - [x] Live: vite `:5222` all 17 SPA routes 200 with `Lattice Arcade Sovereign Network` shell; own node PID stopped, port re-probed closed. Serve-check only, no JS execution or form/POST tests.
