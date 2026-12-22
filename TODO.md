@@ -1,5 +1,17 @@
 # TODO: Short-Term Tasks & Fixes
 
+## Loop 29m — 2026-12-22 re-verification (no version bump, no commit)
+- [x] Re-verified: `VERSION.md` `2.0.38` matches `docs/dashboard.md:29`; `App.jsx:38-55` 17 routes; `Navigation.jsx` mobile 5 + desktop 17; Tier-1 Selected-explicit labels hold; 60 handlers (24+13+23, `/simulate` excluded).
+- [x] Re-verified: scoped `TODO|FIXME|NotImplemented` search clean in frontend + Tier-1 editor; scoped `<<<<<<<` search clean in frontend + game-server. Edge `:9222` 200 read-only, no tabs closed, no debate posted.
+- [ ] Still blocked: shell-gated sync/builds/tests/live crawl with `[QA-AUDIT-TEST]`, debate post, commit/push, deploy.
+
+
+## Loop 29m — 2026-12-22 file-only gap check (no version bump, no commit)
+- [x] Verified: Tier-1 `CustomGameEditor.java:207-254` Selected-explicit holds; `App.jsx:38-55` 17 routes; `Navigation.jsx:38-43` mobile 5 labeled + desktop 17 cover all 17.
+- [x] Verified: backend 60 handlers (lattice 24 `go-lattice/main.go:105-129` with `/simulate:107` excluded + game-server 13 + supertorrent 23); `docs/dashboard.md:29` `2.0.38` matches canonical `VERSION.md`; Tier-3 `references/*` `update=none` staging-only per `.gitmodules:43-45`.
+- [x] Verified: scoped marker searches in both lockfiles returned no output; `game-server/package-lock.json:55-68` sampled window reads clean. Edge `:9222/json/list` 200 via `web_fetch` with generic `Chat — Bobbi` tab present, no project thread, no tabs closed, no debate posted, no CDP listeners.
+- [ ] Still blocked: git/submodule sync, builds/tests, lockfile regen, live crawl with `[QA-AUDIT-TEST]` + cleanup, Muse.ai debate post, version bump, commit/push, deploy (gated on green checks + 2-model consensus).
+
 ## Loop 29m — 2026-12-22 shell-restore leg (compile+test green, no version bump)
 - [x] Verified: `./gradlew compileJava` exit 0 (6 pre-existing deprecation warnings); `./gradlew test` exit 0; fetch OK; submodule sync OK except stale `libs/bobui` lock (left untouched); 17 routes + 60 handlers + Tier-1 labels re-verified; lockfiles 0 markers; Edge project thread present.
 - [ ] Still blocked: live crawl (`:5190`/`:5222` network-denied) with `[QA-AUDIT-TEST]` + cleanup; Muse.ai debate post (draft stands); `libs/bobui` stale lock + `OgmoEditor3-CE` corrupt tree for Robert; version/commit only on green (queued).

@@ -2,6 +2,12 @@
 
 > Scope note (2026-12-21, file-only): canonical roadmap is the Tier-1/2/3 gap extraction at the bottom. The Jules milestone list after this banner is preserved as legacy context.
 
+## Loop 29m — 2026-12-22 file-only gap check (no version bump, no commit)
+- Tier 1: `CustomGameEditor.java:207-254` Selected-explicit holds; 17 routes vs desktop 17 / mobile 5; no code changes made this pass.
+- Tier 2: 60 handlers (24+13+23, `/simulate` excluded); both lockfile scoped marker searches returned no output; `docs/dashboard.md:29` `2.0.38` matches canonical.
+- Tier 3: `references/*` stay `update=none` staging-only, no build cycles.
+- QA: Edge `:9222/json/list` 200 via `web_fetch`; generic Muse tab present, no project thread, no debate posted, no CDP listeners; live crawl + `[QA-AUDIT-TEST]` stays blocked on shell.
+
 This roadmap outlines the major structural plans and strategic milestones for the Jules Autopilot Orchestrator.
 For granular tasks and immediate bug fixes, see `TODO.md`.
 

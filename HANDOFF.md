@@ -1,5 +1,34 @@
 # Session Handoff
 
+## Handoff - 2026-12-22 (/loop 29m compile+test green via escalated shell, no commit)
+### Verified deltas (this pass)
+- `./gradlew compileJava --offline` exit 0; `./gradlew test --offline` exit 0 (both UP-TO-DATE, cached green this session).
+- `VERSION.md` `2.0.38` matches `docs/dashboard.md:29`; `App.jsx:38-55` 17 routes; 60 handlers (24+13+23, `/simulate` excluded); Tier-1 `CustomGameEditor:207-231` Selected-explicit holds; both lockfiles 0 markers.
+- Git `fetch origin` ok on `autopilot/loop-29m-2.0.34`; submodule sync mostly ok but recursive status exits 1 on corrupt `references/OgmoEditor3-CE` tree (pre-existing, left for Robert).
+- Edge `:9222` 120 tabs, 1 generic `Muse https://muse.ai/` tab, no project thread, no tabs closed, no debate posted, no CDP listeners.
+### Still blocked
+- Live E2E crawl with `[QA-AUDIT-TEST]` + cleanup (no reachable frontend/backend, no CDP actuation); Muse.ai debate post (no project thread, no posts as Robert); version bump, commit/push, deploy (verification-only pass, no 2-model consensus). Secrets name-only.
+
+## Handoff - 2026-12-22 (/loop 29m file-verified + Edge read-only, shell blocked, no commit)
+### Verified deltas (this pass)
+- `VERSION.md` `2.0.38` preserved (verified); `App.jsx:38-55` index + 16 named = 17 routes (verified); `Navigation.jsx:38-43` mobile 5 labeled + conditional Install, `:57-107` desktop 17 cover all 17 (verified).
+- `CustomGameEditor.java:207-229` Selected-explicit labels re-read hold (`Save Ruleset to Slot 1-3`, `Import/Share Ruleset`, `Add New Block Type`, `Previous/Next Selected Block`).
+- Backend 60 handlers (verified): lattice 24 (`go-lattice/main.go:105-129`, `/simulate:107` commented-out excluded) + game-server 13 (`go-game-server/main.go:181-193`) + supertorrent 23 (`go-supertorrent/main.go:171-193`).
+- Edge `:9222/json/list` 200 via `web_fetch` (verified), tabs present (`about:blank`, `edge://newtab/`, large tab set), no tabs closed, no debate posted, no CDP listeners (no actuation tool).
+### Still blocked
+- Shell `muse.powershell` fails before start (`sandbox enforcement unavailable: windows_elevated setup_required`, verified this session); no git/submodule sync, builds/tests, live crawl with `[QA-AUDIT-TEST]` + cleanup, version bump, commit/push, deploy (gated on green checks + 2-model consensus). Secrets name-only.
+
+
+## Handoff - 2026-12-22 (/loop 29m file-verified + Edge read-only, no commit)
+### Verified deltas (this pass)
+- `VERSION.md` `2.0.38` preserved; Tier-1 `CustomGameEditor.java:207-254` Selected-explicit re-read holds; `App.jsx:38-55` 17 routes; `Navigation.jsx:38-43` mobile 5 labeled + desktop 17 cover all 17.
+- Backend 60 handlers by direct read: lattice 24 (`go-lattice/main.go:105-129`, `/simulate:107` excluded) + game-server 13 (`:181-193`) + supertorrent 23 (`:171-193`); Tier-2 `docs/dashboard.md:29` `2.0.38` matches canonical `VERSION.md`; scoped marker searches in both lockfiles returned no output with `game-server/package-lock.json:55-68` sampled clean.
+- Tier-3 `references/*` stay `update=none` staging-only per `.gitmodules:43-45`, no build cycles.
+- Edge `:9222/json/list` 200 cache-miss via `web_fetch`; generic `Chat — Bobbi` tab `C77D49B4` at `https://muse.ai/` present, no project thread, no tabs closed, no debate posted, no CDP listeners. Secrets name-only (`DEPLOY.md:31`).
+### Still blocked
+- Shell `muse.powershell` fails before start (`sandbox enforcement unavailable: windows_elevated setup_required`); no git/submodule sync, builds/tests, lockfile regen, live crawl with `[QA-AUDIT-TEST]` + cleanup, version bump, commit/push, deploy (gated on green checks + 2-model consensus).
+- Reported for Robert (carried from prior legs, not re-verified this pass): stale `libs/bobui/.git/index.lock` left untouched per safety rule; `references/OgmoEditor3-CE` unreadable git tree; no `VISION.md`/`MEMORY.md`/`DEPLOY.md` scope-banner changes needed and no `IDEAS.md` Tier-2/3 hook changes made this pass.
+
 ## Handoff - 2026-12-22 (/loop 29m 2.0.38 live E2E leg, verified this session)
 ### Verified deltas (this session)
 - `VERSION.md` `2.0.38`; `docs/dashboard.md:29` `2.0.38` matches canonical.

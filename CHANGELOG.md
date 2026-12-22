@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.38] - 2026-12-22 file-only gap check (no version bump, no commit)
+- Verified file-only: Tier-1 `CustomGameEditor.java:207-254` Selected-explicit holds; `App.jsx:38-55` 17 routes with desktop 17 + mobile 5 cover; backend 60 handlers (lattice 24 with `/simulate` excluded + game-server 13 + supertorrent 23).
+- Verified file-only: `docs/dashboard.md:29` `2.0.38` matches canonical `VERSION.md`; Tier-3 `references/*` stay `update=none` staging-only; scoped lockfile marker searches returned no output.
+- Limits: Edge `:9222/json/list` 200 read-only via `web_fetch` with generic Muse tab present, no project thread, no debate posted, no CDP listeners; no shell, so no sync/builds/tests/regen/live crawl with `[QA-AUDIT-TEST]`, no version bump, commit/push, or deploy. Secrets name-only.
+
 ## [2.0.38] - 2026-12-22 loop 29m live E2E leg (verified this session)
 - Verified live: own `vite --port 5173` served all 17 SPA routes 200 (`/`,`/wallet`,`/governance`,`/mobile`,`/market`,`/supernode`,`/system`,`/explorer`,`/trophies`,`/casino`,`/swap`,`/gallery`,`/staking`,`/dex`,`/vault`,`/multisig`,`/manual`, same shell + title); server stopped by own PID afterward, other sessions' processes untouched.
 - Verified live: lattice `:4001` reads 200 (`/status`,`/health`,`/peers`,`/market/bids`,`/pools`,`/nfts`,`/anchors`,`/proposals`); `/heartbeat` 400 GET-gated as expected. No writes sent (protected live chain), no cleanup needed. `game-server`/`supertorrent` not running: 13+23 handlers code-verified only.
