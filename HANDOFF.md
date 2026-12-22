@@ -1,5 +1,45 @@
 # Session Handoff
 
+## Handoff - 2026-12-22 (/loop 29m Netty-preserve + Edge file-path QA, no commit)
+### Verified deltas (read-only, this pass)
+- Preserved: `BobsGameClient.java:7` + `BobsGameServer.java:5` `io.netty.channel.Channel`; 0 `org.jboss.netty` in `net/`; 0 `bool` in `puzzle/`; `VERSION.md` `2.0.35`; stale logs ignored.
+- `App.jsx:38-55` 17 routes; lattice 24 + game-server 13 + supertorrent 23 = 60 handlers (`/simulate` excluded); Tier-1 `CustomGameEditor:207-254` holds; lockfiles 0 markers; secrets name-only.
+- Edge `:9222/json/list` 200 via fetch, Muse.ai `C77D49B413F3215864274AF14F43EDBA` present generic, no tabs closed, no debate posted; `:5222`/`:3200` fetch denied — live crawl not claimed.
+- `TODO.md` + `ROADMAP.md` appended with this leg; `VISION.md`/`MEMORY.md`/`DEPLOY.md` banners preserved.
+### Still blocked
+- Shell down; no sync/builds/tests/regen, live crawl with `[QA-AUDIT-TEST]` cleanup, debate post, version bump, commit/push, deploy.
+
+## Handoff - 2026-12-22 (/loop 29m file-only re-verify, shell blocked, no commit)
+### Verified deltas (read-only, this pass)
+- `VERSION.md` `2.0.35`; `App.jsx:38-55` 17 routes; lattice 24 + game-server 13 + supertorrent 23 = 60 handlers (`/simulate` excluded); `CustomGameEditor:207-254` Tier-1 Selected-explicit holds; both lockfiles 0 `<<<<<<<` hits; secrets name-only.
+- `ROADMAP.md` + `TODO.md` appended with this file-only re-verify leg; `VISION.md`/`MEMORY.md`/`DEPLOY.md` banners preserved, no version logic touched.
+### Still blocked (not retried)
+- Shell `windows_elevated setup_required`; no git/submodule sync, builds/tests, regen, live crawl, debate post, version bump, commit/push, deploy.
+
+## Handoff - 2026-12-22 (/loop 29m docs-governance leg, file-only, no commit)
+### Verified deltas (read-only, this pass)
+- `VERSION.md` `2.0.35`; `App.jsx:38-55` 17 routes (index `/` + 16 named); desktop nav 17 cover all 17; mobile 5 Mint/Wallet/DEX/Casino/More->`/manual` with visible labels + `title`/`aria-label` (`Navigation.jsx:38-43`).
+- Handlers 60 active by search: lattice 24 (`go-lattice/main.go:105-129`, `/simulate:107` commented-out excluded) + game-server 13 (`:181-193`) + supertorrent 23 (`:171-193`).
+- Tier-1 Selected-explicit holds by direct read (`CustomGameEditor.java:207-254`); markers 0 `<<<<<<<` hits in both lockfiles by targeted search.
+- Edge `:9222/json/list` 200 via fetch, 33 entries incl Muse.ai `C77D49B413F3215864274AF14F43EDBA` (`Muse`, `https://muse.ai/`), generic thread, no tabs closed, no debate posted, no CDP listeners; `:3200/dashboard` + `:5222/` refused — live crawl blocked, no writes sent.
+- Secrets names-only (`DEPLOY.md:31`); no values copied.
+### Still blocked (no shell retry, no impersonation)
+- Shell stays down (`sandbox enforcement unavailable`); no git/submodule sync, builds/tests, lockfile regen, live crawl with `[QA-AUDIT-TEST]` cleanup, version bump, commit/push, or deploy.
+- No version bump, no commit/push (checks could not pass), no deploy (needs checks + 2-model consensus).
+
+## Handoff - 2026-12-22 (/loop 29m file-only re-verification, shell blocked, no commit)
+### Verified deltas (read-only, this pass)
+- `VERSION.md` `2.0.35`; `App.jsx:38-55` 17 routes (index `/` + 16 named); desktop nav 17 cover all 17; mobile 5 Mint/Wallet/DEX/Casino/More->`/manual` with visible labels + `title`/`aria-label` (`Navigation.jsx:38-43`).
+- Handlers 60 active by search: lattice 24 (`go-lattice/main.go:105-129`, `/simulate:107` commented-out excluded) + game-server 13 (`:181-193`) + supertorrent 23 (`:171-193`).
+- Tier-1 Selected-explicit holds by direct read (`CustomGameEditor.java:207-254`: `Save Ruleset to Slot 1-3`, `Import/Share Ruleset`, `Add New Block Type`, `Remove Selected Block`, `Assign Selected Block to Selected Piece`, `Center/Normalize All Rotations in Selected Piece`, `Clear Duplicate/Empty Rotations in Selected Piece`, Save hints at `:1633,1715`).
+- Markers: `<<<<<<<` 0 hits in `bobcoin/frontend/package-lock.json` + `bobcoin/game-server/package-lock.json` (bounded search this pass); prior `game-server:62-63` tail stands resolved per 2.0.35 green leg.
+- Secrets: name-only location noted at `DEPLOY.md:31` (`JULES_API_KEY`); no values copied anywhere.
+### Still blocked (evidence, no retries that would violate policy)
+- Shell `muse.powershell` fails before start (`sandbox enforcement unavailable: windows_elevated setup_required`); no git/submodule sync, builds/tests, lockfile regen, live CDP crawl, or commit/push this pass.
+- No CDP actuation tool in this session: no Runtime/Network listeners, no console-error sweep, no `[QA-AUDIT-TEST]` writes; no tabs closed.
+- Muse.ai debate: no project-specific thread; no posts made under Robert's identity. Paste-ready prompt from prior handoff stands.
+- No version bump, no commit/push (standing git rule: no commit without explicit ask; shell down regardless), no deploy (needs automated checks + 2-model consensus).
+
 ## Handoff - 2026-12-22 (section 2+4 leg: services brought up for smoke, debate still blocked)
 ### Section 4 — bring-up + smoke (executed, processes stopped, artifacts cleaned)
 - `:4001` was refused because nothing listened. Built `bobcoin/go-lattice` (`go build` exit 0), ran it briefly as PID 127232, then stopped it by PID and deleted the binary.

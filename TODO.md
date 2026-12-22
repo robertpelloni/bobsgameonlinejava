@@ -287,3 +287,17 @@
 - [x] Brought up + smoked then stopped: lattice `:4001` (`/status`+`/health` 200 with bodies, `/peers` 200 `[]`, `/heartbeat` 400 GET-gated); vite `:5222` (`/wallet`, `/manual`, `/dex` 200 + app title). Own artifacts removed (`lattice.sqlite`, binary); `:5222` re-probed refused.
 - [x] Limits labeled: serve/smoke checks only — no CDP listeners, no console sweep, no `[QA-AUDIT-TEST]` POST payloads, no signed-out walk. Full E2E NOT claimed.
 - [ ] Debate: no project thread exists; no safe chat-actuation tool — paste-ready prompt left in `HANDOFF.md` for Robert. No deploy.
+
+## Loop 29m — 2026-12-22 docs-governance leg (file-only, no commit, no version bump)
+- [x] Verified: `VERSION.md` `2.0.35`; 17 routes; 60 handlers (24+13+23, `/simulate` excluded); Tier-1 Selected-explicit holds; both lockfiles 0 markers; Edge `:9222` 200 with generic Muse.ai tab, no tabs closed.
+- [ ] Still blocked: git/submodule sync, builds/tests, live crawl with `[QA-AUDIT-TEST]` + cleanup, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 file-only re-verify (no shell, no commit)
+- [x] Verified by read/search: `VERSION.md` `2.0.35`; `App.jsx:38-55` 17 routes; lattice 24 + game-server 13 + supertorrent 23 = 60 (`/simulate` excluded); `CustomGameEditor:207-254` Tier-1 holds; both lockfiles 0 `<<<<<<<` hits; secrets name-only.
+- [ ] Still blocked (shell `windows_elevated setup_required`, not retried): sync, builds/tests, regen, live crawl, debate, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 Netty-preserve + Edge file-path QA (no commit, no version bump)
+- [x] Preserved: `src/main/java/com/bobsgame/net/BobsGameClient.java:7` + `BobsGameServer.java:5` still `io.netty.channel.Channel` (Netty 4); 0 `org.jboss.netty` in `src/main/java/com/bobsgame/net`; 0 `bool` hits in `src/main/java/com/bobsgame/puzzle` — stale `build_output.txt` not used.
+- [x] Verified: `App.jsx:38-55` 17 routes; lattice 24 (`:105-129`, `/simulate:107` excluded) + game-server 13 (`:181-193`) + supertorrent 23 (`:171-193`) = 60; Tier-1 `Save Ruleset to Slot 1-3`, `Import/Share Ruleset`, `Center All Rotations`, `Clear Duplicate/Empty Rotations`, `Copy History Share Link` hold; `VERSION.md` `2.0.35`.
+- [x] Edge file-path: `:9222/json/list` 200 via fetch, Muse.ai `C77D49B413F3215864274AF14F43EDBA` (`Chat — Bobbi`, `https://muse.ai/`) present, generic thread, no tabs closed, no debate posted, no CDP listeners; `:5222/` + `:3200/dashboard` fetch denied by network policy — live crawl not claimed.
+- [ ] Still blocked: shell sync/builds/tests/regen, live crawl with `[QA-AUDIT-TEST]` + cleanup, debate post, version bump, commit/push, deploy.

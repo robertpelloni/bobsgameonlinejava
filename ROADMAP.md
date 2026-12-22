@@ -253,3 +253,17 @@ For granular tasks and immediate bug fixes, see `TODO.md`.
 ## Loop 29m — 2026-12-22 green leg (compile+test exit 0, 2.0.35, unpushed)
 - Tier-1 labels complete (0 bare-shorthand hits); 17 routes + 60 handlers hold; both lockfiles 0 markers; Edge 31 tabs with Muse.ai present, no debate posted (no project thread); `:3200` 200, `:5222/:5190/:4001` refused.
 - Ordered: merge origin/main +7 docs-only, commit 2.0.35, push.
+
+## Loop 29m — 2026-12-22 docs-governance leg (file-only, no commit, no version bump)
+- Verified: `2.0.35`; 17 routes (`App.jsx:38-55`); 60 handlers (24+13+23, `/simulate` excluded); Tier-1 Selected-explicit holds (`CustomGameEditor:207-254`); both lockfiles 0 markers; Edge `:9222` 200 with 33 entries incl generic Muse.ai tab, no tabs closed.
+- Still blocked: live crawl (`:3200`/`:5222` refused), debate (no project thread), version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 file-only re-verify (no shell, no commit)
+- Verified by read/search: `VERSION.md` `2.0.35`; `App.jsx:38-55` 17 routes; lattice 24 (`:105-129`, `/simulate` excluded) + game-server 13 + supertorrent 23 = 60 handlers; `CustomGameEditor:207-254` Tier-1 Selected-explicit holds; both lockfiles 0 `<<<<<<<` hits; secrets name-only.
+- Still blocked (shell `windows_elevated setup_required`, not retried): sync, builds/tests, regen, live crawl with `[QA-AUDIT-TEST]`, debate post, version bump, commit/push, deploy.
+
+## Loop 29m — 2026-12-22 Netty-preserve + Edge file-path QA (no commit, no version bump)
+- Preserved Netty 4: `BobsGameClient.java:7` + `BobsGameServer.java:5` `io.netty.channel.Channel`; 0 `org.jboss` in `net/`; 0 `bool` in `puzzle/`; stale `build_output.txt` ignored.
+- Verified: 17 routes + 60 handlers (24+13+23, `/simulate` excluded); Tier-1 labels hold; `VERSION.md` `2.0.35`.
+- Edge `:9222/json/list` 200 via fetch with generic Muse.ai tab present, no tabs closed, no debate posted; `:5222`/`:3200` fetch denied — live crawl not claimed.
+- Still blocked: shell sync/builds/tests/regen, live crawl with cleanup, debate, version bump, commit/push, deploy.

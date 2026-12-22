@@ -2,6 +2,9 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased] - 2026-12-22 Netty-preserve + Edge file-path QA (file-only, no commit)
+- Preserved Netty 4 Channel imports + zero `bool` in puzzle; verified 17 routes + 60 handlers; Edge `:9222` 200 with Muse.ai tab present, no debate posted; `:5222`/`:3200` fetch denied; no version bump.
+
 ## [2.0.35] - 2026-12-22 loop 29m green leg (verified, unpushed)
 - Verified: `./gradlew compileJava` exit 0; `./gradlew test` exit 0; 0 markers in both lockfiles; 17 routes (`App.jsx:38-55`); 60 handlers (lattice 24 + game-server 13 + supertorrent 23, `/simulate` excluded); Tier-1 Selected-explicit labels hold with 0 bare-shorthand hits.
 - Probes: Edge `:9222/json/list` 31 tabs incl Muse.ai `(1) Chat — Bobbi` (`C77D49B4`), no tabs closed, no debate posted (no project thread); `127.0.0.1:3200/dashboard` 200; `:5222/`, `:5190/`, `:4001/status` refused (000) — live crawl blocked, no writes sent.
