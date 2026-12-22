@@ -1,5 +1,10 @@
 # TODO: Short-Term Tasks & Fixes
 
+## Loop 29m — 2026-12-22 live smoke leg (commit 01b51b2 pushed, serve-check only)
+- [x] Live: lattice `:4001` `/status` online + `/health` healthy + `/peers`, `/market/bids`, `/pools`, `/nfts`, `/anchors`, `/proposals`, `/blocks` all 200; `/heartbeat` 400 GET-gated as expected; binary + test DB removed, own PID stopped.
+- [x] Live: vite `:5222` all 17 SPA routes 200 with `Lattice Arcade Sovereign Network` shell; own node PID stopped, port re-probed closed. Serve-check only, no JS execution or form/POST tests.
+- [ ] Still blocked: full interactive E2E (no CDP actuation/headless browser), Muse.ai sweep (no project thread, no posts as Robert), deploy (needs 2-model consensus), OgmoEditor3-CE repair (Robert-gated).
+
 ## Loop 29m — 2026-12-22 re-verification (no version bump, no commit)
 - [x] Re-verified: `VERSION.md` `2.0.38` matches `docs/dashboard.md:29`; `App.jsx:38-55` 17 routes; `Navigation.jsx` mobile 5 + desktop 17; Tier-1 Selected-explicit labels hold; 60 handlers (24+13+23, `/simulate` excluded).
 - [x] Re-verified: scoped `TODO|FIXME|NotImplemented` search clean in frontend + Tier-1 editor; scoped `<<<<<<<` search clean in frontend + game-server. Edge `:9222` 200 read-only, no tabs closed, no debate posted.

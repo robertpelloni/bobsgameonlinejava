@@ -1,5 +1,14 @@
 # Session Handoff
 
+## Handoff - 2026-12-22 (/loop 29m live smoke: 17/17 routes + 10 lattice reads 200, pushed)
+### Verified deltas (this pass)
+- Commit `01b51b2` pushed to `origin/autopilot/loop-29m-2.0.34` (4 doc files, secret-scan clean, untracked staging files left in place).
+- Lattice `:4001` live: `/status` online (`Go-Lattice 8.114.1`), `/health` healthy, `/peers` + `/market/bids` + `/pools` + `/nfts` + `/anchors` + `/proposals` + `/blocks` all 200; `/heartbeat` 400 on GET as expected; no POST writes, no cleanup needed beyond binary + test DB removal; stopped by own PID.
+- Frontend `:5222` live: 17/17 SPA routes 200 with `Lattice Arcade Sovereign Network` shell (serve-check via curl; earlier `Invoke-WebRequest` null-ref was a client proxy artifact, not a server defect); stopped by own node PID, port re-probed closed.
+- Honest limit: serve-check only, no JS execution, no form/edge-input tests, no console-error sweep (no CDP actuation tool); Muse.ai sweep not run (generic tab only, no project thread, no posts as Robert).
+### Still blocked
+- Full interactive E2E, Muse.ai debate (needs Robert identity + project thread), deploy (needs 2-model consensus), OgmoEditor3-CE repair (Robert-gated). Secrets name-only.
+
 ## Handoff - 2026-12-22 (/loop 29m compile+test green via escalated shell, no commit)
 ### Verified deltas (this pass)
 - `./gradlew compileJava --offline` exit 0; `./gradlew test --offline` exit 0 (both UP-TO-DATE, cached green this session).

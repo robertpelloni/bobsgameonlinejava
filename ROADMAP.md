@@ -2,6 +2,10 @@
 
 > Scope note (2026-12-21, file-only): canonical roadmap is the Tier-1/2/3 gap extraction at the bottom. The Jules milestone list after this banner is preserved as legacy context.
 
+## Loop 29m — 2026-12-22 live smoke leg (commit 01b51b2 pushed)
+- Tier 1: labels hold, no code changes. Tier 2: lattice `:4001` 10 read endpoints 200 + vite `:5222` 17/17 routes 200 (serve-check only); both servers stopped by own PID with artifacts cleaned. Tier 3: staging-only, no builds.
+- QA: Edge 120 tabs, 1 generic Muse tab, no project thread, no CDP listeners; full interactive E2E + Muse.ai sweep stay blocked; deploy needs 2-model consensus; Ogmo repair Robert-gated.
+
 ## Loop 29m — 2026-12-22 file-only gap check (no version bump, no commit)
 - Tier 1: `CustomGameEditor.java:207-254` Selected-explicit holds; 17 routes vs desktop 17 / mobile 5; no code changes made this pass.
 - Tier 2: 60 handlers (24+13+23, `/simulate` excluded); both lockfile scoped marker searches returned no output; `docs/dashboard.md:29` `2.0.38` matches canonical.
