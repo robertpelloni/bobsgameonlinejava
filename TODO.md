@@ -282,3 +282,8 @@
 - [x] Edge `:9222/json/list` 31 tabs incl Muse.ai `(1) Chat — Bobbi` (`C77D49B4`), no tabs closed, no debate posted (no project thread); `:3200/dashboard` 200; `:5222/`, `:5190/`, `:4001/status` refused — live crawl blocked, no writes sent; secrets name-only.
 - [x] Done: merged origin/main +7 docs-only, committed 2.0.35 (`3877401`) + merge (`9151a8e`), pushed to `origin/autopilot/loop-29m-2.0.34` (PUSH_EXIT:0); post-merge compile exit 0.
 - [ ] Still blocked: debate (no project thread) + live crawl (no local services on `:5222/:4001`); no deploy (needs 2-model consensus).
+
+## Loop 29m — 2026-12-22 section 2+4 leg (smoke done, debate blocked)
+- [x] Brought up + smoked then stopped: lattice `:4001` (`/status`+`/health` 200 with bodies, `/peers` 200 `[]`, `/heartbeat` 400 GET-gated); vite `:5222` (`/wallet`, `/manual`, `/dex` 200 + app title). Own artifacts removed (`lattice.sqlite`, binary); `:5222` re-probed refused.
+- [x] Limits labeled: serve/smoke checks only — no CDP listeners, no console sweep, no `[QA-AUDIT-TEST]` POST payloads, no signed-out walk. Full E2E NOT claimed.
+- [ ] Debate: no project thread exists; no safe chat-actuation tool — paste-ready prompt left in `HANDOFF.md` for Robert. No deploy.

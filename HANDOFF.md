@@ -1,5 +1,17 @@
 # Session Handoff
 
+## Handoff - 2026-12-22 (section 2+4 leg: services brought up for smoke, debate still blocked)
+### Section 4 — bring-up + smoke (executed, processes stopped, artifacts cleaned)
+- `:4001` was refused because nothing listened. Built `bobcoin/go-lattice` (`go build` exit 0), ran it briefly as PID 127232, then stopped it by PID and deleted the binary.
+- Live bodies: `/status` 200 `{"status":"online","engine":"Go-Lattice 8.114.1","blocks":0,"accounts":0, ... zero hashes}`; `/health` 200 `{"status":"healthy","peers":0,"quorum":100,"tps":0,...}`; `/peers` 200 `[]`; `/heartbeat` 400 on GET (method-gated, not a defect).
+- `:5222` was refused because no dev server ran (vite default is 5173). Ran `vite --port 5222 --strictPort` briefly as PID 57092: `/wallet`, `/manual`, `/dex` all 200 with `<title>Lattice Arcade Sovereign Network</title>`; stopped by PID. Serve-check only — no JS execution, no form/edge-input tests.
+- Cleanup: own test DB `lattice.sqlite` (16KB, created by the smoke run) removed; `lattice-smoke.exe` removed; `:5222` re-probed refused afterward. Only pre-existing untracked staging files remain.
+- Honest limit: no CDP websocket actuation tool exists in this session, so no Runtime/Network listeners and no console-error sweep; full interactive E2E (signed-out human walk, `[QA-AUDIT-TEST]` POST payloads with cleanup) is NOT claimed.
+### Section 2 — debate (blocked, needs Robert)
+- Edge tab scan matches only the generic Muse.ai `(3) Chat — Bobbi` tab; no project-specific thread exists, and this session has no safe way to type into Robert's live chat (injection would act under his identity). No debate posted, no tabs closed.
+- Paste-ready prompt for Robert is below; consensus stays advisory, Robert decides.
+> Muse.ai debate prompt (paste into a project thread): "Bobsgame vs bobcoin state: Java/LibGDX Tier-1 editor labels now fully Selected-explicit (verified, compile+test green, v2.0.35 pushed); lattice `:4001` smoke healthy (`/status` online, 0 blocks/peers) and frontend serves 200s on all probed SPA routes, but no full interactive E2E exists (no headless browser, no CDP listeners) and no project-thread debate has run. Ask Gemini + ChatGPT to attack: (1) is the one-UI parity-first call right for the editor, or is there a concrete surface that still needs a Simple/Advanced split — name it; (2) what is the single highest-risk gap before any deploy — mobile nav, ZK/FHE claims, or untested chain-write paths — with the cheapest falsifying test for each; (3) what should be cut or deferred. Demand trade-offs and blunt dissent, no rubber-stamping."
+
 ## Handoff - 2026-12-22 (green leg, 2.0.35, pushed)
 ### Push record (executed)
 - `3877401` v2.0.35 (11 files) + merge `9151a8e` (origin/main +7 docs-only, `.gitignore` superset kept) pushed to `origin/autopilot/loop-29m-2.0.34` (new branch, PUSH_EXIT:0); post-merge `./gradlew compileJava` exit 0.
