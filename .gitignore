@@ -16,6 +16,6 @@ backend-go/backend-go
 hs_err_pid*.log
 replay_pid*.log
 
-# Generated artifacts
+# Generated artifacts (both branches agree)
 .pi-lens/cache/
 **/.pi-lens/cache/
